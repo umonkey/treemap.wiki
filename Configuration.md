@@ -4,10 +4,16 @@ This section describes how to configure components.
 
 ### SQLITE_PATH
 
-This variable defines the [SQLite](https://www.sqlite.org/) database to use, if you're using the SQLite backend.  The value is the file path, relative or absolute.  Example:
+When using the [SQLite](https://www.sqlite.org/) backend, you need to specify the name of the database to use.  This variable does just that.  The value is the file path, relative or absolute.  Example:
 
 ```
-SQLITE_PATH=./database.sqlite ./treemap
+$ SQLITE_PATH=./database.sqlite ./treemap
+```
+
+To create the database, use the provided schema file, like this:
+
+```
+$ sqlite3 ./database.sqlite < dev/schema-sqlite.sql
 ```
 
 
