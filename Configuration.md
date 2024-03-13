@@ -10,6 +10,8 @@ When using the [SQLite](https://www.sqlite.org/) backend, you need to specify th
 $ SQLITE_PATH=./database.sqlite ./treemap
 ```
 
+Or, you can put the path in your `.env` file, see [this example](https://github.com/umonkey/treemap/blob/master/backend/.env.dist).
+
 To create the database, use the provided schema file, like this:
 
 ```
