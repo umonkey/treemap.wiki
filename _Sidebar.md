@@ -1,2 +1,3 @@
 - [[About this app|Home]]
 - [[API Documentation|API]]
+- [[Configuration]]
