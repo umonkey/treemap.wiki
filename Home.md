@@ -17,6 +17,8 @@ Currently the only supported database is [SQLite](https://www.sqlite.org/).  It 
 
 [DynamoDB](https://aws.amazon.com/dynamodb/) is another possible options, because it is serverless and requires no infrastructure set up, has pay per request billing, a significant free tier (25GB and 200M requests per month).  It is tricky to run geospatial queries in DynamoDB efficiently, but one solution is to assign trees to blocks 1x1 km and query the data by those blocks.
 
+Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/pricing).
+
 
 ## Requirements
 
