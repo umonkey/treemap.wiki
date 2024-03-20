@@ -6,7 +6,7 @@ This is a simple task tracker.
 - [ ] Add the "add tree" button.
 - [ ] Add the "add tree" dialog.
 - [ ] Find a map layer in English.
-- [x] Add Storybook to test components. #13
+- [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 
 
 ## Backend
