@@ -10,6 +10,10 @@ Welcome to the treemap wiki!
 
 This is an API-first application, with backend written in Rust, and frontend written in TypeScript (Vue).  For database, we use SQLite, for processing requests we use Amazon SQS (maybe a local queue implementation, also based on SQLite?).
 
+### Database
+
+Currently the only supported database is SQLite.  It was chosen as the default option because it can handle enormous numbers of simple queries, and quite a few updates.  This usage profile fits the application needs perfectly.  SQLite also requires almost zero hosting costs.
+
 
 ## Requirements
 
