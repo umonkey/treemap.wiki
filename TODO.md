@@ -2,10 +2,10 @@ This is a simple task tracker.
 
 ## Frontend
 
-- [ ] Use geolocation API to center on first load.
+- [x] Use geolocation API to center.
 - [ ] Add the "add tree" button.
 - [ ] Add the "add tree" dialog.
-- [ ] Find a map layer in English.
+- [x] Find a map layer in English.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 
 
