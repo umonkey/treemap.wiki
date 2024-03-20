@@ -1,6 +1,9 @@
 Welcome to the treemap wiki!
 
-This is an open source project for mapping urban trees.
+**Table of Contents:**
+
+- [Architecture](#architecture)
+- [Requirements](#requirements)
 
 
 ## Architecture
