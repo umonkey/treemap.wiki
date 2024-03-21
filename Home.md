@@ -35,5 +35,5 @@ User experience:
 
 Database:
 
-- Store individual trees with the following attributes: id, lat, lon, genus, year_planted, height.
+- Store individual trees with the following attributes: id, lat, lon, genus, year_planted, height.  See the [schema file](https://github.com/umonkey/treemap/blob/master/backend/dev/schema-sqlite.sql) for details.
 - Store multiple photos for each tree.  Each photo has a full resolution URL and a thumbnail URL.
