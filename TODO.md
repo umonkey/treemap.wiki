@@ -11,6 +11,6 @@ This is a simple task tracker.
 
 ## Backend
 
-- [ ] Create a queue for processing the data.
+- [ ] Create a queue for delayed request processing.
 - [ ] Receive the tree data from the frontend and send to a queue.
 - [ ] Research if DynamoDB can be used for geo-spatial data.
