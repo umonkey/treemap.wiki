@@ -15,7 +15,7 @@ This is an API-first application, with backend written in Rust, and frontend wri
 
 Currently the only supported database is [SQLite](https://www.sqlite.org/).  It was chosen as the default option because it is serverless, can handle enormous numbers of simple queries, and quite a few updates.  This usage profile fits the application needs perfectly.  SQLite also requires almost zero hosting costs.
 
-[DynamoDB](https://aws.amazon.com/dynamodb/) is another possible options, because it is serverless and requires no infrastructure set up, has pay per request billing, a significant free tier (25GB and 200M requests per month).  It is tricky to run geospatial queries in DynamoDB efficiently, but one solution is to assign trees to blocks 1x1 km and query the data by those blocks.
+[DynamoDB](https://aws.amazon.com/dynamodb/) is another possible options, because it is serverless and requires no infrastructure set up, has pay per request billing, a significant free tier (25GB and 200M requests per month).  It is tricky to run geospatial queries in DynamoDB efficiently, but one solution is to assign trees to blocks 1x1 km and query the data by those blocks.  The problem with this approach is that there can be a lot of data, but we can optimize this later.  DynamoDB would mostly be valuable for diskless environments like [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform), so not the first thing to implement anyway.
 
 Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/pricing), [App Engine](https://cloud.google.com/appengine?hl=en), maybe something else.
 
