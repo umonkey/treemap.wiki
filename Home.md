@@ -42,6 +42,7 @@ Backend:
 
 - The application is distributed as a Docker container ready to run on any system.
 - No compilation is needed, and no additional components need to be installed, other than the Docker infrastructure (or Podman).
+- Users are authenticated using Google and Apple auth providers, which are built into mobile phones.
 
 Frontend:
 
