@@ -13,4 +13,4 @@ This is a simple task tracker.
 
 - [ ] Create a queue for delayed request processing.
 - [ ] Receive the tree data from the frontend and send to a queue.
-- [ ] Research if DynamoDB can be used for geo-spatial data.
+- [ ] Research if [DynamoDB](https://github.com/umonkey/treemap/wiki#database) can be used for geo-spatial data.
