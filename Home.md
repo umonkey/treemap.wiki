@@ -24,15 +24,14 @@ Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/prici
 
 User experience:
 
-- The app must work on mobile phones.
-- The app lists trees on the visible rectangle.
-  - Use [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API) to center the screen on start.
-  - Use clustering to group multiple trees.
-- Clicking on a tree should bring a dialog with information on that tree.
-  - That information includes GPS coordinates, genus, photos.
-  - There is a *Share* button to share this exact tree.
-  - There is a *Subscribe* button to follow changes made to that tree.
-- There is an *Add* button that opens a dialog to add a new tree.
+- The app is mobile-first.  The intended use is to add new trees to the map as they are found, which naturally happens on the go, so the main audience is people with phones.
+- The UI follows the minimalist approach.
+- The UI focuses around a map, with occasional dialogs displaying over it.
+- The map UI follows the patterns established by the most common map providers: Google, Yandex, Apple.
+- Users can add one tree at a time, by entering species and a comment.  When a tree record is created, more comments and photos can be added.
+- Each tree has a dedicated page, where comments and photos can be found. That page has the "Share" button.
+- Users can follow (star) trees to subscribe to any updates made to them: new comments, photos, etc.
+- There is a page with recent changes to all followed trees.
 
 Database:
 
