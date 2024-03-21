@@ -37,3 +37,13 @@ Database:
 
 - Store individual trees with the following attributes: id, lat, lon, genus, year_planted, height.  See the [schema file](https://github.com/umonkey/treemap/blob/master/backend/dev/schema-sqlite.sql) for details.
 - Store multiple photos for each tree.  Each photo has a full resolution URL and a thumbnail URL.
+
+Backend:
+
+- The application is distributed as a Docker container ready to run on any system.
+- No compilation is needed, and no additional components need to be installed, other than the Docker infrastructure (or Podman).
+
+Frontend:
+
+- The frontend is compiled into static JavaScript files, requires no server side rendering.
+- The distributed Docker container image contains the frontend files, configured to access the API as if it was running on the same host.
