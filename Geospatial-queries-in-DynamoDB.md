@@ -1,0 +1,1 @@
+Amazon's [DynamoDB](https://aws.amazon.com/dynamodb/) is a key-value database, which is serverless and has almost infinite performance, but unfortunately the support for indexes is very basic which makes it impossible to run geospatial queries easily (like, filtering by lat and lon in the same query).
