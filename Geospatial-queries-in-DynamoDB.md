@@ -15,3 +15,8 @@ One solution to this might be to use different block size for different zooms.  
 ```
 
 This way we can use up to 9 queries for any zoom level.  The downside is that with every tree update, we'd need to go through all supported zoom levels, find the square that the tree belongs to, then find all trees that are in that square, then update the list of item ids in the database.  Not impossible, and for a database of this kind, which isn't updated too often, that would be a viable solution.  But still much messier than an SQL database.
+
+
+## Slicing by longitude
+
+Similar to the above, but instead of assigning square ids, just add a single key with integer longitude degree.  Then it would be possible to query data for one particular degree, then filter by latitude on the client.  That effectively makes 360 slices of the database.  But still, for smallest zoom, we'd need to send 360 queries which isn't going to work.
