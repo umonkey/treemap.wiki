@@ -9,11 +9,11 @@ This is a simple task tracker.
   - [ ] Add an overlay window for mobile.
 - [x] Find a map layer in English.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
-
+- [ ] Remove zoom buttons from mobile UI.
 
 ## Backend
 
 - [ ] Create a queue for delayed request processing.
 - [ ] Receive the tree data from the frontend and send to a queue.
-- [ ] Add new tree props to table `trees_props`.
+- [x] Add new tree props to table `trees_props`.
 - [ ] Research if [DynamoDB](https://github.com/umonkey/treemap/wiki#database) can be used for geo-spatial data.
