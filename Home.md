@@ -19,6 +19,8 @@ Currently the only supported database is [SQLite](https://www.sqlite.org/).  It 
 
 Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/pricing), [App Engine](https://cloud.google.com/appengine?hl=en), maybe something else.
 
+When processing data updates, we use [[event sourcing]] to keep a history of updates.
+
 
 ## Requirements
 
