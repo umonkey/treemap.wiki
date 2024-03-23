@@ -4,8 +4,8 @@ This is a simple task tracker.
 
 - [x] Use geolocation API to center.
 - [x] Add the "add tree" button.
-- [ ] Add the "add tree" dialog.
-  - [ ] Add a side pane for desktop.
+- [x] Add the "add tree" dialog.
+  - [x] Add a side pane for desktop.
   - [ ] Add an overlay window for mobile.
 - [x] Find a map layer in English.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
