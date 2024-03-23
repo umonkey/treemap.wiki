@@ -16,6 +16,8 @@ One solution to this might be to use different block size for different zooms.  
 
 This way we can use up to 9 queries for any zoom level.  The downside is that with every tree update, we'd need to go through all supported zoom levels, find the square that the tree belongs to, then find all trees that are in that square, then update the list of item ids in the database.  Not impossible, and for a database of this kind, which isn't updated too often, that would be a viable solution.  But still much messier than an SQL database.
 
+Actually, this approach might be needed with an SQL database too, because on smallest zoom we'd have to return the whole database, which isn't a good idea.  Even clustering 1M of records on the backend before returning to the client doesn't look like a good idea, so we'd need zoom based pre-clustering anyway.
+
 
 ## Slicing by longitude
 
