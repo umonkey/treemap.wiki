@@ -17,3 +17,4 @@ This is a simple task tracker.
 - [ ] Receive the tree data from the frontend and send to a queue.
 - [x] Add new tree props to table `trees_props`.
 - [x] Research if [DynamoDB](https://github.com/umonkey/treemap/wiki#database) can be used for [[geo-spatial data|Geospatial queries in DynamoDB]].
+- [ ] Request authentication.
