@@ -3,8 +3,8 @@ This section describes how to configure components.
 **Table of Contents:**
 
 - [Backend](#backend)
-  - [SQLITE_PATH](#sqlite-path)
-  - [TREEMAP_WORKERS](#treemap-workers)
+  - [SQLITE_PATH](#sqlite_path)
+  - [TREEMAP_WORKERS](#treemap_workers)
 
 
 ## Backend
