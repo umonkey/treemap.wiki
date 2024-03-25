@@ -1,10 +1,10 @@
 **Table of Contents:**
 
-- [Installing TreeMap](#installing-treemap)
+- [Running with Docker](#running-with-docker)
 - [Running a development setup](#running-a-development-setup)
 
 
-## Installing TreeMap
+## Running with Docker
 
 The recommended way for now is to use [Docker](https://www.docker.com/).  You need to install it on your machine, then use this command to run the server:
 
