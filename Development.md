@@ -56,3 +56,5 @@ info Using tsconfig paths for react-docgen
 ## Docker image
 
 To build the [Docker image](https://github.com/umonkey/treemap/pkgs/container/treemap), please go to the root of the source code tree, and run `make build-image`.  The image will be built using two builder steps for backend and frontend, then merged into a single target image.  To publish the image, use the `make publish-image` command.  (Version number in the make file might need to be updated.)
+
+You obviously need Docker or Podman installed for this step.
