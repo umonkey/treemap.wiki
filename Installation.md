@@ -1,4 +1,4 @@
-**Table of Contents:*
+**Table of Contents:**
 
 - [Installing TreeMap](#installing-treemap)
 - [Running a development setup](#running-a-development-setup)
