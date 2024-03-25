@@ -14,3 +14,33 @@ cargo run
 [2024-03-25T18:58:17Z DEBUG treemap] Initializing app state.
 [2024-03-25T18:58:17Z INFO  treemap::services::database::sqlite] Using SQLite database from var/database.sqlite.
 ```
+
+
+## Frontend
+
+To work on the frontend, you need Node v20+ installed locally.  Then go to the `frontend` folder and run `make storybook`.  That will start a [Storybook](https://storybook.js.org/) server on port 6006 which is a very handy way to develop and test the UI.  All API requests are mocked so no backend is needed.
+
+To test the code, use commands `make lint` and `make test`.  To run frontend locally, use `make serve`, it will be connecting to the API at `localhost:8000`, which was launched in the previous step.
+
+```
+$ make storybook
+npm run storybook -- --no-open
+
+> frontend@0.0.0 storybook
+> storybook dev -p 6006 --no-open
+
+@storybook/cli v8.0.4
+
+info => Starting manager..
+info => Starting preview..
+info Using tsconfig paths for react-docgen
+╭──────────────────────────────────────────────────╮
+│                                                  │
+│   Storybook 8.0.4 for react-vite started         │
+│   313 ms for manager and 704 ms for preview      │
+│                                                  │
+│    Local:            http://localhost:6006/      │
+│    On your network:  http://192.168.5.3:6006/    │
+│                                                  │
+╰──────────────────────────────────────────────────╯
+```
