@@ -5,6 +5,7 @@ This section describes how to configure components.
 - [Backend](#backend)
   - [SQLITE_PATH](#sqlite_path)
   - [TREEMAP_WORKERS](#treemap_workers)
+- [Configuring Docker](#configuring-docker)
 
 
 ## Backend
@@ -29,3 +30,16 @@ $ sqlite3 ./database.sqlite < dev/schema-sqlite.sql
 ### TREEMAP_WORKERS
 
 This environment variable controls how many worker threads will be running.  For development purpose, one thread is enough.  For production environment, it is recommended to run as many as you have CPU cores.  It makes sense to run a few times more workers in case there are blocking tasks inside requests (we'll need to measure this).
+
+
+## Configuring Docker
+
+When running the app from a Docker image, environment variables can be set using the `-e` command line switch, for example:
+
+```
+$ docker run -p 8000:8000 -v $PWD/var:/app/var \
+  -e TREEMAP_WORKERS=100 \
+  ghcr.io/umonkey/treemap:latest
+```
+
+This will run 100 worker threads instead of whatever is the default value.
