@@ -6,13 +6,30 @@
 
 ## Running with Docker
 
-The recommended way for now is to use [Docker](https://www.docker.com/).  You need to install it on your machine, then use this command to run the server:
+The recommended way for now is to use [Docker](https://www.docker.com/).  You need to install Docker on your machine, then run the TreeMap app on a specific port like 8002, then configure a CDN, like Cloudflare (which has a free plan) to proxy requests to that server and port.
 
-```
-$ docker run -p 8000:8000 -v $PWD/var:/app/var ghcr.io/umonkey/treemap:latest
+To start the server, use a script like this:
+
+``` sh
+#!/bin/sh
+mkdir -p var
+docker run --detach -p 8002:8000 --volume $PWD/var:/app/var --restart unless-stopped --name treemap ghcr.io/umonkey/treemap:latest
 ```
 
-This will make the app available at [localhost:8000](http://localhost:8000), with the SQLite database stored in `./var`.  The application can be configured using environment variables, see the [[configuration]] page for details.
+To update the image (software version) and restart the server, use a script like this:
+
+``` sh
+#!/bin/sh
+IMAGE="ghcr.io/umonkey/treemap:latest"
+
+mkdir -p var
+docker pull $IMAGE
+docker stop treemap
+docker rm treemap
+docker run --detach -p 8002:8000 --volume $PWD/var:/app/var --restart unless-stopped --name treemap $IMAGE
+```
+
+This will make the app available at [localhost:8002](http://localhost:8002), with the SQLite database stored in `./var`.  The application can be configured using environment variables, see the [[configuration]] page for details.
 
 Note that the app is not yet ready for production, as it lacks user authentication and a lot more.
 
