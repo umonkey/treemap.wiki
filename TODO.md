@@ -6,7 +6,7 @@ This is a simple task tracker.
 - [x] Add the "add tree" button.
 - [x] Add the "add tree" dialog.
   - [x] Add a side pane for desktop.
-  - [ ] Add an overlay window for mobile.
+  - [x] Add a bottom pane for mobile.
 - [x] Find a map layer in English.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 - [x] Remove zoom buttons from mobile UI.
