@@ -23,4 +23,4 @@ This is a simple task tracker.
 
 ## Other
 
-- [ ] Set up Docker image publishing via GitHub Actions.
+- [x] Set up Docker image publishing via GitHub Actions.
