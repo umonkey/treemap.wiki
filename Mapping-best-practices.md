@@ -2,3 +2,5 @@ It's a lot of fun to walk around the streets, adding trees to the map using a ph
 
 - Prepare a list of streets to map.
 - Print parts of the map on paper, using [Field Papers](https://fieldpapers.org/compose).
+- Take the printed papers to the field, make notes.
+- Come back home, use your laptop or any other device to add the data to the database.
