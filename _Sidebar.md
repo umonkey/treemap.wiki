@@ -3,4 +3,5 @@
 - [[Installation]]
 - [[Configuration]]
 - [[TODO]]
+- [[HOWTO]]
 - [[Development]]
