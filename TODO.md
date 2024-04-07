@@ -9,7 +9,7 @@ This is a simple task tracker.
   - [x] Add a bottom pane for mobile.
   - [ ] Use crosshair style pointing when adding trees.
 - [x] Find a map layer in English.
-  - [ ] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
+  - [x] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 - [x] Remove zoom buttons from mobile UI.
 - [ ] Log in using Google.
