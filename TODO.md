@@ -15,6 +15,7 @@ This is a simple task tracker.
 - [ ] Log in using Google.
 - [ ] Log in using Apple.
 - [ ] Pull trees from OSM.
+- [ ] Push trees to OSM.
 
 
 ## Backend
