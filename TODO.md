@@ -8,6 +8,7 @@ This is a simple task tracker.
   - [x] Add a side pane for desktop.
   - [x] Add a bottom pane for mobile.
 - [x] Find a map layer in English.
+  - [ ] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 - [x] Remove zoom buttons from mobile UI.
 - [ ] Log in using Google.
