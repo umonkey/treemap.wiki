@@ -14,6 +14,8 @@ This is a simple task tracker.
 - [x] Remove zoom buttons from mobile UI.
 - [ ] Log in using Google.
 - [ ] Log in using Apple.
+- [ ] Pull trees from OSM.
+
 
 ## Backend
 
