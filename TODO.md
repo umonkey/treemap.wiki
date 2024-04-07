@@ -16,7 +16,7 @@ This is a simple task tracker.
 - [ ] Log in using Apple.
 - [ ] Pull trees from OSM.
 - [ ] Push trees to OSM.
-- [ ] Add a page on mapping best practices.
+- [ ] Add a page on [[mapping best practices]].
 
 
 ## Backend
