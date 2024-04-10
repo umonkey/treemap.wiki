@@ -15,6 +15,8 @@ This section describes how to configure components.
 
 This is a password used when creating and verifying [JWT tokens](https://jwt.io/), used for authenticating users.  By default, a built in value is used, which is known to everyone, so anyone can forge authentication tokens and impersonate users.  In a production environment, you should set it to something actually secret using the `JWT_SECRET` environment variable.
 
+You can use an online generator like [this one](https://randomkeygen.com/) to generate a unique secret.
+
 
 ### SQLITE_PATH
 
