@@ -12,7 +12,7 @@ This is a simple task tracker.
   - [x] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
 - [x] Remove zoom buttons from mobile UI.
-- [ ] Log in using Google.
+- [x] Log in using Google.
 - [ ] Log in using Apple.
 - [ ] Pull trees from OSM.
 - [ ] Push trees to OSM.
