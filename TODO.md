@@ -10,6 +10,7 @@ This is a simple task tracker.
   - [x] Use crosshair style pointing when adding trees.
   - [ ] Upload tree photos.
   - [ ] Add species name.
+- [ ] Add the edit tree UI.
 - [x] Find a map layer in English.
   - [x] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
 - [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
