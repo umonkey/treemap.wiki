@@ -2,6 +2,6 @@
 - [[API Documentation|API]]
 - [[Installation]]
 - [[Configuration]]
-- [[TODO]]
 - [[HOWTO]]
 - [[Development]]
+  - [[TODO]]
