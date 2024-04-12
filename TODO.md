@@ -1,39 +1,46 @@
 This is a simple task tracker.
 
+## Features
 
-## Frontend
+- [ ] Browse the map of trees.
+  - [ ] Use the geolocation API to find where you are.
+  - [ ] Remember map center and zoom between sessions.
+  - [ ] Search for trees by name or genus.
+  - [ ] Search for trees by state: healthy, sick, deformed.
+  - [ ] Marker colors depend on tree state (healthy, sick).
+  - [ ] Use clustering to speed up display.
+  - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
+  - [ ] Find a base layer in English.
+- [ ] Get details for a tree.
+  - [ ] Share tree details.
+  - [ ] Subscribe to changes for a tree.
+  - [ ] Quick indication of tree status using colors.
+  - [ ] Display who added the tree.
+  - [ ] Display when tree info was added and updated.
+- [ ] Add a new tree to the map.
+  - [ ] Pick tree coordinates.
+  - [ ] Add basic tree info: name, height, circumference, canopy, state.
+  - [ ] Add photos.
+  - [ ] Add tree genus / species.
+  - [ ] Add a howto page for genus / species.
+  - [ ] Adopt an existing database of tree species.
+- [ ] Edit an existing tree.
+  - [ ] Update tree name, height, circumference, canopy, state.
+  - [ ] Change (correct) tree location.
+  - [ ] Add more photos.
+  - [ ] Add more comments.
+- [ ] Community features.
+  - [x] Authenticate using Google, Android-friendly.
+  - [ ] Authenticate using Apple, iPhone-friendly.
+  - [ ] Share a tree.
+  - [x] Describe [[mapping best practices]].
+- [ ] Data exchange.
+  - [ ] Pull trees from OSM.
+  - [ ] Push changes to OSM.
 
-- [x] Use geolocation API to center.
-- [x] Add the "add tree" button.
-- [x] Add the "add tree" dialog.
-  - [x] Add a side pane for desktop.
-  - [x] Add a bottom pane for mobile.
-  - [x] Use crosshair style pointing when adding trees.
-  - [ ] Upload tree photos.
-  - [ ] Add species name.
-  - [ ] Add tree status.
-- [ ] Add tree species database.
-- [ ] Add comments to trees.
-- [x] Add the edit tree UI.
-- [x] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
-- [ ] Find a map layer in English.
-- [x] Add Storybook to test components. [#13](https://github.com/umonkey/treemap/pull/13)
-- [x] Remove zoom buttons from mobile UI.
-- [x] Log in using Google.
-- [ ] Log in using Apple.
-- [ ] Pull trees from OSM.
-- [ ] Push trees to OSM.
-- [x] Add a page on [[mapping best practices]].
 
+## Development
 
-## Backend
-
-- [ ] Create a queue for delayed request processing.
-- [ ] Receive the tree data from the frontend and send to a queue.
-- [x] Add new tree props to table `trees_props`.
+- [ ] Use a queue like SQS for delayed update processing. Should increase stability.
 - [x] Research if [DynamoDB](https://github.com/umonkey/treemap/wiki#database) can be used for [[geo-spatial data|Geospatial queries in DynamoDB]].
-- [x] Authenticate requests.
-
-## Other
-
 - [x] Set up Docker image publishing via GitHub Actions.
