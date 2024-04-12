@@ -12,7 +12,7 @@ This is a simple task tracker.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
   - [ ] Find a base layer in English.
   - [ ] Display a photo in the map popups.
-  - [ ] Display tree state and update date in the popup.
+  - [x] Display tree state and update date in the popup.
 - [ ] Get details for a tree.
   - [x] Display basic tree info, location.
   - [ ] Share tree details.
