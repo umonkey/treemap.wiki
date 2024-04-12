@@ -1,5 +1,6 @@
 This is a simple task tracker.
 
+
 ## Frontend
 
 - [x] Use geolocation API to center.
@@ -10,6 +11,7 @@ This is a simple task tracker.
   - [x] Use crosshair style pointing when adding trees.
   - [ ] Upload tree photos.
   - [ ] Add species name.
+  - [ ] Add tree status.
 - [ ] Add tree species database.
 - [ ] Add comments to trees.
 - [x] Add the edit tree UI.
