@@ -6,4 +6,4 @@ The app currently uses the following base layers:
 
 Possible additions:
 
-- [OpenAerialMaps](https://map.openaerialmap.org/)
+- [OpenAerialMaps](https://map.openaerialmap.org/) if they have a layer ready.
