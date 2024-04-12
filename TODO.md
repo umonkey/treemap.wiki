@@ -3,29 +3,30 @@ This is a simple task tracker.
 ## Features
 
 - [ ] Browse the map of trees.
-  - [ ] Use the geolocation API to find where you are.
+  - [x] Use the geolocation API to find where you are.
   - [ ] Remember map center and zoom between sessions.
   - [ ] Search for trees by name or genus.
   - [ ] Search for trees by state: healthy, sick, deformed.
   - [ ] Marker colors depend on tree state (healthy, sick).
-  - [ ] Use clustering to speed up display.
+  - [x] Use clustering to speed up display.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
   - [ ] Find a base layer in English.
 - [ ] Get details for a tree.
+  - [x] Display basic tree info, location.
   - [ ] Share tree details.
   - [ ] Subscribe to changes for a tree.
   - [ ] Quick indication of tree status using colors.
   - [ ] Display who added the tree.
   - [ ] Display when tree info was added and updated.
 - [ ] Add a new tree to the map.
-  - [ ] Pick tree coordinates.
-  - [ ] Add basic tree info: name, height, circumference, canopy, state.
+  - [x] Pick tree coordinates.
+  - [x] Add basic tree info: name, height, circumference, canopy, state.
   - [ ] Add photos.
   - [ ] Add tree genus / species.
   - [ ] Add a howto page for genus / species.
   - [ ] Adopt an existing database of tree species.
 - [ ] Edit an existing tree.
-  - [ ] Update tree name, height, circumference, canopy, state.
+  - [x] Update tree name, height, circumference, canopy, state.
   - [ ] Change (correct) tree location.
   - [ ] Add more photos.
   - [ ] Add more comments.
