@@ -11,6 +11,8 @@ This is a simple task tracker.
   - [x] Use clustering to speed up display.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
   - [ ] Find a base layer in English.
+  - [ ] Display a photo in the map popups.
+  - [ ] Display tree state and update date in the popup.
 - [ ] Get details for a tree.
   - [x] Display basic tree info, location.
   - [ ] Share tree details.
@@ -35,6 +37,7 @@ This is a simple task tracker.
   - [ ] Authenticate using Apple, iPhone-friendly.
   - [ ] Share a tree.
   - [x] Describe [[mapping best practices]].
+  - [ ] Add moderation for images.
 - [ ] Data exchange.
   - [ ] Pull trees from OSM.
   - [ ] Push changes to OSM.
