@@ -11,6 +11,7 @@ This is a simple task tracker.
   - [ ] Upload tree photos.
   - [ ] Add species name.
 - [ ] Add tree species database.
+- [ ] Add comments to trees.
 - [x] Add the edit tree UI.
 - [x] Add [vector tiles](https://docs.mapbox.com/api/maps/vector-tiles/) for infinite zoom.
 - [ ] Find a map layer in English.
