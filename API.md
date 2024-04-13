@@ -24,6 +24,12 @@ Authorization: Bearer ..token..
 }
 ```
 
+Example response:
+
+``` HTTP
+202 OK HTTP/1.1
+```
+
 
 ## Get tree details
 
