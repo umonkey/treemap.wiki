@@ -1,8 +1,11 @@
 **Table of Contents:**
 
-- [Add a tree](#add-a-tree)
-- [Get tree details](#get-tree-details)
-- [List trees](#list-trees)
+- Trees
+  - [Add a tree](#add-a-tree)
+  - [Get tree details](#get-tree-details)
+  - [List trees](#list-trees)
+- Authentication
+  - [Login with Google](#login-with-google)
 
 
 ## Add a tree
@@ -89,5 +92,34 @@ Content-Type: application/json
       "lon": -122.4194
     }
   ]
+}
+```
+
+
+### Login with Google
+
+This requires an access token received from Google.  The token will be verified, user account will be created (if needed), then a local authentication token will be returned.
+
+Example request:
+
+``` http
+POST /v1/login/google HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "foobar"
+}
+```
+
+Example response:
+
+``` http
+200 OK HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "secret",
+  "name": "Alice",
+  "picture": "https://..."
 }
 ```
