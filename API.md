@@ -5,6 +5,7 @@
   - [Get tree details](#get-tree-details)
   - [List trees](#list-trees)
   - [Update tree properties](#update-tree-properties)
+  - [Update tree position](#update-tree-position)
 - Authentication
   - [Login with Google](#login-with-google)
 
@@ -113,6 +114,27 @@ Content-Type: application/json
   "circumference": 1.4,
   "diameter": 17.0,
   "state": "sick",
+}
+```
+
+Example response:
+
+``` http
+202 Accepted HTTP/1.1
+```
+
+
+### Update tree position
+
+Example request:
+
+``` http
+PUT /v1/trees/{id}/position
+Content-Type: application/json
+
+{
+  "lat": 1.2,
+  "lon": 3.4
 }
 ```
 
