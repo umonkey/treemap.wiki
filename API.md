@@ -41,7 +41,7 @@ GET /v1/trees/123 HTTP/1.0
 
 Example response:
 
-```
+``` http
 200 OK HTTP/1.0
 Content-Type: application/json
 
