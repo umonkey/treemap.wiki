@@ -8,7 +8,7 @@
 
 Example request:
 
-`` HTTP
+``` HTTP
 POST /v1/trees HTTP/1.0
 Authorization: Bearer ..token..
 
