@@ -15,7 +15,7 @@ This is a simple task tracker.
   - [x] Display tree state and update date in the popup.
 - [ ] Get details for a tree.
   - [x] Display basic tree info, location.
-  - [ ] Share tree details.
+  - [x] Share tree details.
   - [ ] Subscribe to changes for a tree.
   - [ ] Quick indication of tree status using colors.
   - [ ] Display who added the tree.
@@ -35,7 +35,8 @@ This is a simple task tracker.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
   - [ ] Authenticate using Apple, iPhone-friendly.
-  - [ ] Share a tree.
+  - [x] Share a tree.
+    - [ ] Generate preview images for sharing.
   - [x] Describe [[mapping best practices]].
   - [ ] Add moderation for images.
 - [ ] Data exchange.
