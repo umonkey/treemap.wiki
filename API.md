@@ -68,6 +68,9 @@ GET /v1/trees HTTP/1.0
 Example response:
 
 ``` json
+200 OK HTTP/1.1
+Content-Type: application/json
+
 {
   "trees": [
     {
