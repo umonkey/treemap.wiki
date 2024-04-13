@@ -4,6 +4,7 @@
   - [Add a tree](#add-a-tree)
   - [Get tree details](#get-tree-details)
   - [List trees](#list-trees)
+  - [Update tree properties](#update-tree-properties)
 - Authentication
   - [Login with Google](#login-with-google)
 
@@ -93,6 +94,32 @@ Content-Type: application/json
     }
   ]
 }
+```
+
+
+### Update tree properties
+
+This call can change numeric properties, such as name, height, etc.  For changing the location, a different endpoint should be used, see below.
+
+Example request:
+
+``` http
+PUT /v1/trees/{id}
+Content-Type: application/json
+
+{
+  "name": "Big Oak",
+  "height": 27.0,
+  "circumference": 1.4,
+  "diameter": 17.0,
+  "state": "sick",
+}
+```
+
+Example response:
+
+``` http
+202 Accepted HTTP/1.1
 ```
 
 
