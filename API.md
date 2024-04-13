@@ -1,6 +1,27 @@
 **Table of Contents:**
 
+- [Add a tree](#add-a-tree)
 - [List trees](#list-trees)
+
+
+## Add a tree
+
+Example request:
+
+`` HTTP
+POST /v1/trees HTTP/1.0
+Authorization: Bearer ..token..
+
+{
+  "lat": 1.2,
+  "lon": 3.4,
+  "name": "Big Oak",
+  "height": 25.0,
+  "circumference": "3.72",
+  "diameter": "15",
+  "state": "healthy",
+}
+```
 
 
 ## List trees
