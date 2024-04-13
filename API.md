@@ -1,6 +1,7 @@
 **Table of Contents:**
 
 - [Add a tree](#add-a-tree)
+- [Get tree details](#get-tree-details)
 - [List trees](#list-trees)
 
 
@@ -11,6 +12,32 @@ Example request:
 ``` HTTP
 POST /v1/trees HTTP/1.0
 Authorization: Bearer ..token..
+
+{
+  "lat": 1.2,
+  "lon": 3.4,
+  "name": "Big Oak",
+  "height": 25.0,
+  "circumference": "3.72",
+  "diameter": "15",
+  "state": "healthy",
+}
+```
+
+
+## Get tree details
+
+Example request:
+
+``` HTTP
+GET /v1/trees/123 HTTP/1.0
+```
+
+Example response:
+
+```
+200 OK HTTP/1.0
+Content-Type: application/json
 
 {
   "lat": 1.2,
