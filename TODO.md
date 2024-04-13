@@ -4,7 +4,7 @@ This is a simple task tracker.
 
 - [ ] Browse the map of trees.
   - [x] Use the geolocation API to find where you are.
-  - [ ] Remember map center and zoom between sessions.
+  - [x] Remember map center and zoom between sessions.
   - [ ] Search for trees by name or genus.
   - [ ] Search for trees by state: healthy, sick, deformed.
   - [ ] Marker colors depend on tree state (healthy, sick).
