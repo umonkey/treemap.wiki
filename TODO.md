@@ -51,3 +51,5 @@ This is a simple task tracker.
 - [x] Set up Docker image publishing via GitHub Actions.
 - [ ] Rate limit updates.
 - [ ] Rate limit file uploads.
+- [ ] Add S3 based file upload backend.
+- [ ] Add local zero-config file upload backend for testing.
