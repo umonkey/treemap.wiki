@@ -16,6 +16,10 @@
 - [OpenTreeMap at GitHub](https://github.com/OpenTreeMap)
 - [Open Tree Logger](https://open-innovations.org/projects/osmedit/trees/), another abandoned tree map.  Shows a bunch of trees with their ids, that's all.
 
+Some helpful software not specific to trees:
+
+- [StreetComplete](https://streetcomplete.app/), update OSM maps on the go.
+
 
 ## Publications
 
