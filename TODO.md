@@ -20,6 +20,7 @@ This is a simple task tracker.
   - [x] Quick indication of tree status using colors.
   - [ ] Display who added the tree.
   - [x] Display when tree info was updated.
+  - [ ] Display all photos uploaded for a tree.
 - [x] Add a new tree to the map.
   - [x] Pick tree coordinates.
   - [x] Add basic tree info: name, height, circumference, canopy, state.
