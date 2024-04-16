@@ -6,6 +6,7 @@
 - [Melbourne Tree Map](http://melbourneurbanforestvisual.com.au/#mapexplore)
 - [All Trees in the Netherlands](https://boomregister.nl/overzichtskaart-van-de-bomen-in-nederland/)
 - [Treezilla](https://treezilla.org/) (UK)
+- [Leeds Tree Map](https://leaf.leeds.ac.uk/news/i-tree-leeds-putting-a-value-on-the-citys-trees/)
 
 
 ## Software
