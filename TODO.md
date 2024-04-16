@@ -39,6 +39,10 @@ This is a simple task tracker.
     - [ ] Generate preview images for sharing.
   - [x] Describe [[mapping best practices]].
   - [ ] Add moderation for images.
+- [ ] Monitoring
+  - [ ] Find trees that have core basic missing.
+  - [ ] Find trees that have no photos.
+  - [ ] Find trees that were updated more than N months ago.
 - [ ] Data exchange.
   - [ ] Pull trees from OSM.
   - [ ] Push changes to OSM.
