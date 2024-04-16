@@ -13,11 +13,11 @@ This is a simple task tracker.
   - [ ] Find a base layer in English.
   - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
-- [ ] Get details for a tree.
+- [x] Get details for a tree.
   - [x] Display basic tree info, location.
   - [x] Share tree details.
   - [ ] Subscribe to changes for a tree.
-  - [ ] Quick indication of tree status using colors.
+  - [x] Quick indication of tree status using colors.
   - [ ] Display who added the tree.
   - [x] Display when tree info was updated.
 - [x] Add a new tree to the map.
