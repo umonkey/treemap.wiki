@@ -2,7 +2,7 @@ This is a simple task tracker.
 
 ## Features
 
-- [ ] Browse the map of trees.
+- [x] Browse the map of trees.
   - [x] Use the geolocation API to find where you are.
   - [x] Remember map center and zoom between sessions.
   - [ ] Search for trees by name or genus.
@@ -11,7 +11,7 @@ This is a simple task tracker.
   - [x] Use clustering to speed up display.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
   - [ ] Find a base layer in English.
-  - [ ] Display a photo in the map popups.
+  - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
 - [ ] Get details for a tree.
   - [x] Display basic tree info, location.
@@ -23,14 +23,14 @@ This is a simple task tracker.
 - [ ] Add a new tree to the map.
   - [x] Pick tree coordinates.
   - [x] Add basic tree info: name, height, circumference, canopy, state.
-  - [ ] Add photos.
+  - [x] Add photos.
   - [ ] Add tree genus / species.
   - [ ] Add a howto page for genus / species.
   - [ ] Adopt an existing database of tree species.
 - [ ] Edit an existing tree.
   - [x] Update tree name, height, circumference, canopy, state.
-  - [ ] Change (correct) tree location.
-  - [ ] Add more photos.
+  - [x] Change (correct) tree location.
+  - [x] Add more photos.
   - [ ] Add more comments.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
