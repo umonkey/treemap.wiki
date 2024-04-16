@@ -1,3 +1,5 @@
+This page describes the API endpoints currently implemented.  Some might be missing, look in [this folder](https://github.com/umonkey/treemap/tree/master/backend/src/actions) for up to date information.  (That's the source code, but it's pretty straight-forward.)
+
 **Table of Contents:**
 
 - Trees
