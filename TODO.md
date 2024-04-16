@@ -46,10 +46,10 @@ This is a simple task tracker.
 
 ## Development
 
-- [ ] Use a queue like SQS for delayed update processing. Should increase stability.
+- [x] Use a queue like SQS for off-loading slow tasks like image resizing.
 - [x] Research if [DynamoDB](https://github.com/umonkey/treemap/wiki#database) can be used for [[geo-spatial data|Geospatial queries in DynamoDB]].
 - [x] Set up Docker image publishing via GitHub Actions.
 - [ ] Rate limit updates.
 - [ ] Rate limit file uploads.
-- [ ] Add S3 based file upload backend.
-- [ ] Add local zero-config file upload backend for testing.
+- [ ] Optionally use S3 as file storage.
+- [x] Add local zero-config file upload backend for testing.
