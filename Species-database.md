@@ -1,1 +1,1 @@
-The **species database** is used to find and suggest correct latin tree names.  At the moment of writing this, no existing database could be found, so a home grown solution had to be created and maintained.
+The **species database** is used to find and suggest correct latin tree [names](https://en.wikipedia.org/wiki/Species).  At the moment of writing this, no existing database could be found, so a home grown solution had to be created and maintained.
