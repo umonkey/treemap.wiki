@@ -1,1 +1,3 @@
 The **species database** is used to find and suggest correct latin tree [names](https://en.wikipedia.org/wiki/Species).  At the moment of writing this, no existing database could be found, so a home grown solution had to be created and maintained.
+
+Generally, a well-recognized latin name is needed, to send it to OSM for example, and a list of additional keywords for that name, which would include different versions of local names for that species.
