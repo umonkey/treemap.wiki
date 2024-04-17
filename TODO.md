@@ -37,7 +37,7 @@ This is a simple task tracker.
   - [x] Authenticate using Google, Android-friendly.
   - [ ] Authenticate using Apple, iPhone-friendly.
   - [x] Share a tree.
-    - [ ] Generate preview images for sharing.
+    - [ ] Generate preview images for sharing (og:image).
   - [x] Describe [[mapping best practices]].
   - [ ] Add moderation for images.
 - [ ] Monitoring
