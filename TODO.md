@@ -27,7 +27,7 @@ This is a simple task tracker.
   - [x] Add photos.
   - [ ] Add tree genus / species.
   - [ ] Add a howto page for genus / species.
-  - [ ] Adopt an existing database of tree species.
+  - [ ] Adopt an existing [[database of tree species|Species database]].
 - [x] Edit an existing tree.
   - [x] Update tree name, height, circumference, canopy, state.
   - [x] Change (correct) tree location.
