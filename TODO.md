@@ -32,7 +32,7 @@ This is a simple task tracker.
   - [x] Update tree name, height, circumference, canopy, state.
   - [x] Change (correct) tree location.
   - [x] Add more photos.
-  - [d] Add more comments.
+  - [x] Add more comments.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
   - [ ] Authenticate using Apple, iPhone-friendly.
