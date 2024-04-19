@@ -58,3 +58,4 @@ This is a simple task tracker.
 - [ ] Rate limit file uploads.
 - [ ] Optionally use S3 as file storage.
 - [x] Add local zero-config file upload backend for testing.
+- [ ] Add some load testing scripts.
