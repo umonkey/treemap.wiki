@@ -26,6 +26,8 @@ When processing data updates, we use [[event sourcing]] to keep a history of upd
 
 User experience:
 
+- See [[UX Requirements]]
+
 - The app is mobile-first.  The intended use is to add new trees to the map as they are found, which naturally happens on the go, so the main audience is people with phones.
 - The UI follows the minimalist approach.
 - The UI focuses around a map, with occasional dialogs displaying over it.
