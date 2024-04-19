@@ -4,12 +4,14 @@ Welcome to the treemap wiki!
 
 - [Architecture](#architecture)
   - [Database](#database)
+  - [Load handling](#load-handling)
 - [Requirements](#requirements)
 
 
 ## Architecture
 
 This is an API-first application, with backend written in Rust, and frontend written in TypeScript (Vue).  For database, we use SQLite, for processing requests we use Amazon SQS (maybe a local queue implementation, also based on SQLite?).
+
 
 ### Database
 
@@ -20,6 +22,13 @@ Currently the only supported database is [SQLite](https://www.sqlite.org/).  It 
 Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/pricing), [App Engine](https://cloud.google.com/appengine?hl=en), maybe something else.
 
 When processing data updates, we use [[event sourcing]] to keep a history of updates.
+
+
+### Load handling
+
+All resource consuming operations are off-loaded from the web server process to queue consumers.  Best case, all operations including data updates are performed via the queue, for rate limiting and error recovery.
+
+Currently, there is a built in simple queue based on SQLite.  The plans are to add support for SQS and Redis in future, if SQLite proves to be a bad option for this.  (It sure prevents horizontal scaling.)
 
 
 ## Requirements
