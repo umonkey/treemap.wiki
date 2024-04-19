@@ -4,5 +4,6 @@
 - [[Configuration]]
 - [[HOWTO]]
 - [[Development]]
+  - [[User Stories]]
   - [[TODO]]
 - [[Related|Related sites and software]]
