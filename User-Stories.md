@@ -8,6 +8,10 @@ The user should be able to repeat this cycle with as little actions as possible.
 
 Note that when adding new trees, mappers typically go street by street, and streets have little variation in tree species.  Normally it's 1, rarely more than 3 species of trees combined.  So, on the new tree page, it would be great to have a list of a few recently added tree species to avoid typing the same thing over and over again.  Other attributes, like height or circumference, typically differ and need not be auto-filled.
 
+Some conclusions:
+
+- The map UI should follow best practices established by other map-centered applications, such as Google, Apple or Yandex.
+
 
 ## Mapping (updates)
 
