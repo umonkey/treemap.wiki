@@ -31,8 +31,9 @@ This is a simple task tracker.
 - [x] Edit an existing tree.
   - [x] Update tree name, height, circumference, canopy, state.
   - [x] Change (correct) tree location.
-  - [x] Add more photos.
-  - [x] Add more comments.
+  - [x] Add photos.
+  - [x] Add comments.
+    - [ ] Display comment author and userpic.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
   - [ ] Authenticate using Apple, iPhone-friendly.
