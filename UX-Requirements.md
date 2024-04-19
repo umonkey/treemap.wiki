@@ -7,4 +7,4 @@ This is a process of adding new trees to the database.  This mostly happens in t
 
 ## Analysis
 
-This is when a user is at a fixed location, using a device with a bigger screen, to search for the trees, browse them, review photos and comments, occasionally make corrections to the existing data.
+This is when a user is at a fixed location, using a device with a bigger screen, to search for the trees, browse them, review photos and comments, occasionally make corrections to the existing data.  Like, move trees to make a straight line (which is hard to accomplish on the go), fix or add latin names (because on the go one typically just enters something like "oak").
