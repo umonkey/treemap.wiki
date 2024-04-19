@@ -4,6 +4,8 @@ This application has two main use cases: mapping (different ways) and analysis.
 
 This is a process of adding new trees to the database.  This mostly happens in the field, using a phone.  The user needs to be able to quickly locate themselves on the map, select precisely where a tree is located, add some basic tree description and measurement, upload a photo or a few of them, then repeat the whole cycle.
 
+The user should be able to repeat this cycle with as little actions as possible.
+
 
 ## Mapping (updates)
 
@@ -14,6 +16,8 @@ This is a process of updating the data using live survey.  This mostly happens i
 - List trees updated more than 6 months ago.
 
 They then get a map with pointers of trees to check.  When the tree is updated, photos and measurements are added, the tree is removed from the list, the user can pick another tree on their way to go and check.  This is a kind of gaming procedure, where the user is encouraged to clean up the map around them from incomplete trees.
+
+The process should also be very straight-forward, with a minimalist UI: click a tree, quickly access photo uploads or basic parameters editor, save changes, get back to the original UI.
 
 
 ## Analysis
