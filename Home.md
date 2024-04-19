@@ -53,3 +53,8 @@ Frontend:
 - The frontend is compiled into static JavaScript files, requires no server side rendering.
 - The distributed Docker container image contains the frontend files, configured to access the API as if it was running on the same host.
 - Users are authenticated using Google and/or Apple auth providers, which are built into mobile phones.
+
+Distribution:
+
+- The app should be very easy to run.  Like, a few shell commands to run a pre-compiled image that covers most needs.
+- For complex installations, like distributed setups, an instruction should be written.
