@@ -6,6 +6,8 @@ This is a process of adding new trees to the database.  This mostly happens in t
 
 The user should be able to repeat this cycle with as little actions as possible.
 
+Note that when adding new trees, mappers typically go street by street, and streets have little variation in tree species.  Normally it's 1, rarely more than 3 species of trees combined.  So, on the new tree page, it would be great to have a list of a few recently added tree species to avoid typing the same thing over and over again.  Other attributes, like height or circumference, typically differ and need not be auto-filled.
+
 
 ## Mapping (updates)
 
@@ -20,6 +22,11 @@ They then get a map with pointers of trees to check.  When the tree is updated, 
 The process should also be very straight-forward, with a minimalist UI: click a tree, quickly access photo uploads or basic parameters editor, save changes, get back to the original UI.
 
 
-## Analysis
+## Analysis (research)
 
 This is when a user is at a fixed location, using a device with a bigger screen, to search for the trees, browse them, review photos and comments, occasionally make corrections to the existing data.  Like, move trees to make a straight line (which is hard to accomplish on the go), fix or add latin names (because on the go one typically just enters something like "oak").
+
+
+## Analysis (moderation)
+
+This is when a user reviews updates made by other users.  When adding data on the go, it is easy to make typos.  It should be possible to list recent updates and quickly edit them, if necessary.
