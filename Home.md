@@ -5,6 +5,7 @@ Welcome to the treemap wiki!
 - [Architecture](#architecture)
   - [Database](#database)
   - [Load handling](#load-handling)
+  - [File storage](#file-storage)
 - [Requirements](#requirements)
 
 
@@ -29,6 +30,11 @@ When processing data updates, we use [[event sourcing]] to keep a history of upd
 All resource consuming operations are off-loaded from the web server process to queue consumers.  Best case, all operations including data updates are performed via the queue, for rate limiting and error recovery.
 
 Currently, there is a built in simple queue based on SQLite.  The plans are to add support for SQS and Redis in future, if SQLite proves to be a bad option for this.  (It sure prevents horizontal scaling.)
+
+
+### File storage
+
+It should be possible to use an external file storage, probably based on S3.  While the database can easily live on a small disk, even for a huge map, storing multiple photos for 1M of trees is going to require a lot of space.  So an infinite storage is a requirement for any public service.
 
 
 ## Requirements
