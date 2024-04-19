@@ -26,16 +26,7 @@ When processing data updates, we use [[event sourcing]] to keep a history of upd
 
 User experience:
 
-- See [[UX Requirements]]
-
-- The app is mobile-first.  The intended use is to add new trees to the map as they are found, which naturally happens on the go, so the main audience is people with phones.
-- The UI follows the minimalist approach.
-- The UI focuses around a map, with occasional dialogs displaying over it.
-- The map UI follows the patterns established by the most common map providers: Google, Yandex, Apple.
-- Users can add one tree at a time, by entering species and a comment.  When a tree record is created, more comments and photos can be added.
-- Each tree has a dedicated page, where comments and photos can be found. That page has the "Share" button.
-- Users can follow (star) trees to subscribe to any updates made to them: new comments, photos, etc.
-- There is a page with recent changes to all followed trees.
+- See [[user stories]].
 
 Database:
 
