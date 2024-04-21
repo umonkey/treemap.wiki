@@ -17,3 +17,4 @@ In OSM, single trees are nodes with the following tags of our interest:
 ## Some tools
 
 - To get information on a node by its id, a link [like this](https://www.openstreetmap.org/node/11638197594) can be used.
+- To query the OSM data, we need an API, to query data by a bounding box, or a region or a country id, if there is one.
