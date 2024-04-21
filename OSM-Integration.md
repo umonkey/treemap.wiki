@@ -14,6 +14,12 @@ In OSM, single trees are nodes with the following tags of our interest:
 - [species:wikidata](https://wiki.openstreetmap.org/wiki/Key:species:wikidata) which is a code like *Q158746* which has a detailed information on the [wikidata site](https://www.wikidata.org/wiki/Q158746), including names in many different languages, photos.  Would be great to use this in our species suggestions.
 
 
+## Integration plan
+
+1. Create a script that pulls data from OSM and creates new entries in local database.
+  - If species data is missing, use a default value, like *Unknown tree*.
+
+
 ## Some tools
 
 - To get information on a node by its id, a link [like this](https://www.openstreetmap.org/node/11638197594) can be used.
