@@ -11,7 +11,7 @@ In OSM, single trees are nodes with the following tags of our interest:
 - [lef_type](https://wiki.openstreetmap.org/wiki/Key:leaf_type), can be mapped from species.
 - [genus](https://wiki.openstreetmap.org/wiki/Key:genus), holds the first part of the latin scientific name, like *Quercus* or *Fraxinus*.  There are also localized versions like [genus:en](https://wiki.openstreetmap.org/wiki/Key:genus:en).
 - [species](https://wiki.openstreetmap.org/wiki/Key:species) is the full latin name, like *Quercus robur* or *Tilia cordata*.  If this is set, then `genus` is not needed.
-- [species:wikidata](https://wiki.openstreetmap.org/wiki/Key:species:wikidata) which is a code like *Q158746* which has a detailed information on the [wikidata site](https://www.wikidata.org/wiki/Q158746), including names in many different languages.  Would be great to use this in our species suggestions.
+- [species:wikidata](https://wiki.openstreetmap.org/wiki/Key:species:wikidata) which is a code like *Q158746* which has a detailed information on the [wikidata site](https://www.wikidata.org/wiki/Q158746), including names in many different languages, photos.  Would be great to use this in our species suggestions.
 
 
 ## Some tools
