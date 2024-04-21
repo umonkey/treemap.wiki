@@ -18,3 +18,4 @@ In OSM, single trees are nodes with the following tags of our interest:
 
 - To get information on a node by its id, a link [like this](https://www.openstreetmap.org/node/11638197594) can be used.
 - [Overpass Turbo](https://overpass-turbo.eu/) can be used to construct queries, run them manually and download filtered data for a bounding box.  There are [issues](https://gis.stackexchange.com/questions/127315/filtering-overpass-api-by-country) with finding data related to a country or a region, so perhaps using a pre-defined bounding box is an ok solution for now.
+- The [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) is the official and recommended read-only interface to the OSM data. It should be used to actually execute the queries and get the data we need.
