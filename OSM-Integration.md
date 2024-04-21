@@ -9,7 +9,7 @@ In OSM, single trees are nodes with the following tags of our interest:
 
 - [natural=tree tag](https://wiki.openstreetmap.org/wiki/Tag:natural%3Dtree), defines a single tree.
 - [lef_type](https://wiki.openstreetmap.org/wiki/Key:leaf_type), can be mapped from species.
-- [genus](https://wiki.openstreetmap.org/wiki/Key:genus), holds the first part of the latin name, like *Quercus* or *Fraxinus*.  There are also localized versions like [genus:en](https://wiki.openstreetmap.org/wiki/Key:genus:en).
+- [genus](https://wiki.openstreetmap.org/wiki/Key:genus), holds the first part of the latin scientific name, like *Quercus* or *Fraxinus*.  There are also localized versions like [genus:en](https://wiki.openstreetmap.org/wiki/Key:genus:en).
 
 
 ## Some tools
