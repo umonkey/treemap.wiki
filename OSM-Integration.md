@@ -16,10 +16,9 @@ In OSM, single trees are nodes with the following tags of our interest:
 
 ## Integration plan
 
-1. Add an `osm_id` field to the [[trees table]].
-2. Add the [[osm_nodes table]] to contain information on all trees found during last import.  Use this table to create diffs when sending updates.
-3. Create a script that pulls data from OSM and creates new entries in local database.
-  - If species data is missing, use a default value, like *Unknown tree*.
+1. Add the [[osm_trees table]] to contain information on all trees found during last import.  The table should contain all data that we use, like: genus, height, circumference, etc.  Use this table to create diffs when sending updates.
+2. Create a script that pulls data from OSM and adds it to the [[osm_trees table]].
+3. Add an `osm_id` field to the [[trees table]] to map local trees to OSM.  Assign a value when creating new nodes in OSM.
 
 
 ## Some tools
