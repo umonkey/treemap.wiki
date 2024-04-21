@@ -12,4 +12,6 @@ In OSM, single trees are nodes with the following tags of our interest:
 - [genus](https://wiki.openstreetmap.org/wiki/Key:genus), holds the first part of the latin name, like *Quercus* or *Fraxinus*.  There are also localized versions like [genus:en](https://wiki.openstreetmap.org/wiki/Key:genus:en).
 
 
+## Some tools
+
 - To get information on a node by its id, a link [like this](https://www.openstreetmap.org/node/11638197594) can be used.
