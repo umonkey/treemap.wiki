@@ -1,4 +1,4 @@
-The **osm_trees table** is used to store data received from OSM using the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) during last sync.  The data is used to compile diffs when sending updates to OSM.
+The **osm_trees table** is used to store data received from OSM using the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) during last sync, specific to [natural=tree](https://wiki.openstreetmap.org/wiki/Tag:natural%3Dtree).  The data is used to compile diffs when sending updates to OSM.
 
 
 ### Table structure
