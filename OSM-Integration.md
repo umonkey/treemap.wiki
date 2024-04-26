@@ -1,6 +1,19 @@
 This page collects findings on how to integrate with OSM.
 
-To integrate with OSM, we need to download all trees to the local database, and send updates back to OSM whenever we have them.
+**Table of Contents:**
+
+- [Current status](#current-status)
+- [OSM basics](#osm-basics)
+- [Integration plan](#integration-plan)
+- [Pulling data from OSM](#pulling-data-from-osm)
+- [Some tools](#some-tools)
+
+
+## Current status
+
+- [x] Import new trees from OSM.
+- [ ] Import tree updates from OSM.
+- [ ] Send changes to OSM.
 
 
 ## OSM basics
