@@ -8,6 +8,8 @@
 
 The recommended way for now is to use [Docker](https://www.docker.com/).  You need to install Docker on your machine, then run the TreeMap app on a specific port like 8002, then configure a CDN, like Cloudflare (which has a free plan) to proxy requests to that server and port.
 
+The image includes a statically compiled frontend, the backend binary, [supervisor](http://supervisord.org/) to run the backend and cron, and a crontab to pull [[updates from OSM|OSM Integration]] upon every hour.  The build file is [here](https://github.com/umonkey/treemap/blob/master/container/Dockerfile).
+
 To start the server, use a script like this:
 
 ``` sh
