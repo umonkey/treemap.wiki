@@ -46,7 +46,8 @@ This is a simple task tracker.
   - [ ] Find trees that have no photos.
   - [ ] Find trees that were updated more than N months ago.
 - [ ] Data exchange.
-  - [ ] Pull trees from OSM.
+  - [x] Pull trees from OSM.
+  - [ ] Pull tree changes from OSM.
   - [ ] Push changes to OSM.
 
 
