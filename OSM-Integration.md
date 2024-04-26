@@ -21,6 +21,15 @@ In OSM, single trees are nodes with the following tags of our interest:
 3. Add an `osm_id` field to the [[trees table]] to map local trees to OSM.  Assign a value when creating new nodes in OSM.
 
 
+## Pulling data from OSM
+
+A script that runs every hour pulls data from OSM using the Overpass API.  All matching nodes are saved in the [[osm_trees table]].  For new records, a matching local tree is found, and its `osm_id` property is updated.  If the node is known, it is ignored.
+
+Room for improvement:
+
+- Pull attribute changes from OSM.
+
+
 ## Some tools
 
 - To get information on a node by its id, a link [like this](https://www.openstreetmap.org/node/11638197594) can be used.
