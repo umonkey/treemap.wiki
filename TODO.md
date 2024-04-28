@@ -19,7 +19,7 @@ This is a simple task tracker.
   - [ ] Find a base layer in English.
   - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
-  - [ ] Disable clustering after some zoom level (16+).
+  - [x] Disable clustering after some zoom level (20+).
 - [x] Get details for a tree.
   - [x] Display basic tree info, location.
   - [x] Share tree details.
@@ -29,7 +29,7 @@ This is a simple task tracker.
   - [x] Display when tree info was updated.
   - [x] Display all photos uploaded for a tree.
   - [ ] Display tree id.
-  - [ ] Link from tree details to OSM, Wikidata.
+  - [x] Link from tree details to OSM, Wikidata.
   - [ ] Add full-screen map expander button.
 - [x] Add a new tree to the map.
   - [x] Pick tree coordinates.
