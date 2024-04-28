@@ -1,5 +1,11 @@
 This is a simple task tracker.
 
+**Table of Contents:**
+
+- [Features](#features)
+- [Development](#development)
+
+
 ## Features
 
 - [x] Browse the map of trees.
