@@ -1,0 +1,5 @@
+Searching for trees can be done using text queries.  The entered text is looked for in tree species and notes.  Additional special words can be used to filter search results:
+
+- noimage: only trees with no photos.
+- nometrics: only trees with a metric missing: height, circumference, or crown diameter.
+- sick, dead, deformed, healthy: only trees with a certain status.
