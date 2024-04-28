@@ -19,6 +19,7 @@ This is a simple task tracker.
   - [ ] Find a base layer in English.
   - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
+  - [ ] Disable clustering after some zoom level (16+).
 - [x] Get details for a tree.
   - [x] Display basic tree info, location.
   - [x] Share tree details.
