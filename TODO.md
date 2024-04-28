@@ -5,8 +5,8 @@ This is a simple task tracker.
 - [x] Browse the map of trees.
   - [x] Use the geolocation API to find where you are.
   - [x] Remember map center and zoom between sessions.
-  - [ ] [[Search for trees]] by name or genus.
-  - [ ] Search for trees by state: healthy, sick, deformed.
+  - [x] [[Search for trees]] by name or genus.
+  - [x] Search for trees by state: healthy, sick, deformed.
   - [x] Marker colors depend on tree state (healthy, sick).
   - [x] Use clustering to speed up display.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
@@ -42,8 +42,8 @@ This is a simple task tracker.
   - [x] Describe [[mapping best practices]].
   - [ ] Add moderation for images.
 - [ ] Monitoring
-  - [ ] Find trees that have core basic missing.
-  - [ ] Find trees that have no photos.
+  - [x] Find trees that have basic metrics missing.
+  - [x] Find trees that have no photos.
   - [ ] Find trees that were updated more than N months ago.
 - [ ] Data exchange.
   - [x] Pull trees from OSM.
