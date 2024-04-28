@@ -20,7 +20,6 @@ This is a simple task tracker.
   - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
   - [ ] Disable clustering after some zoom level (16+).
-  - [ ] Link from tree details to OSM, Wikidata.
 - [x] Get details for a tree.
   - [x] Display basic tree info, location.
   - [x] Share tree details.
@@ -29,6 +28,8 @@ This is a simple task tracker.
   - [ ] Display who added the tree.
   - [x] Display when tree info was updated.
   - [x] Display all photos uploaded for a tree.
+  - [ ] Display tree id.
+  - [ ] Link from tree details to OSM, Wikidata.
 - [x] Add a new tree to the map.
   - [x] Pick tree coordinates.
   - [x] Add basic tree info: name, height, circumference, canopy, state.
