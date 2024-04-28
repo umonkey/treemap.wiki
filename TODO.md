@@ -16,20 +16,20 @@ This is a simple task tracker.
   - [x] Marker colors depend on tree state (healthy, sick).
   - [x] Use clustering to speed up display.
   - [x] Use a [[vector map|Base layers]] for higher quality and zoom.
-  - [ ] Find a base layer in English.
   - [x] Display a photo in the map popups.
   - [x] Display tree state and update date in the popup.
   - [x] Disable clustering after some zoom level (20+).
+  - [ ] Find a base layer in English.
 - [x] Get details for a tree.
   - [x] Display basic tree info, location.
   - [x] Share tree details.
-  - [ ] Subscribe to changes for a tree.
   - [x] Quick indication of tree status using colors.
-  - [ ] Display who added the tree.
   - [x] Display when tree info was updated.
   - [x] Display all photos uploaded for a tree.
   - [x] Display tree id.
   - [x] Link from tree details to OSM, Wikidata.
+  - [ ] Subscribe to changes for a tree.
+  - [ ] Display who added the tree.
   - [ ] Add full-screen map expander button.
 - [x] Add a new tree to the map.
   - [x] Pick tree coordinates.
@@ -46,10 +46,10 @@ This is a simple task tracker.
     - [ ] Display comment author and userpic.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
-  - [ ] Authenticate using Apple, iPhone-friendly.
   - [x] Share a tree.
     - [ ] Generate preview images for sharing (og:image).
   - [x] Describe [[mapping best practices]].
+  - [ ] Authenticate using Apple, iPhone-friendly.
   - [ ] Add moderation for images.
 - [ ] Monitoring
   - [x] Find trees that have basic metrics missing.
