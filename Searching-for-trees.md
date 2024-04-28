@@ -3,3 +3,17 @@ Searching for trees can be done using text queries.  The entered text is looked 
 - noimage: only trees with no photos.
 - nometrics: only trees with a metric missing: height, circumference, or crown diameter.
 - sick, dead, deformed, healthy: only trees with a certain status.
+
+## Examples
+
+Search for sick maples:
+
+```
+sick acer
+```
+
+Search for planes with no photos:
+
+```
+platanus noimage
+```
