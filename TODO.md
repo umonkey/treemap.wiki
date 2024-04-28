@@ -30,6 +30,7 @@ This is a simple task tracker.
   - [x] Display all photos uploaded for a tree.
   - [ ] Display tree id.
   - [ ] Link from tree details to OSM, Wikidata.
+  - [ ] Add full-screen map expander button.
 - [x] Add a new tree to the map.
   - [x] Pick tree coordinates.
   - [x] Add basic tree info: name, height, circumference, canopy, state.
