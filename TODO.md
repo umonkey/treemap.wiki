@@ -28,7 +28,7 @@ This is a simple task tracker.
   - [ ] Display who added the tree.
   - [x] Display when tree info was updated.
   - [x] Display all photos uploaded for a tree.
-  - [ ] Display tree id.
+  - [x] Display tree id.
   - [x] Link from tree details to OSM, Wikidata.
   - [ ] Add full-screen map expander button.
 - [x] Add a new tree to the map.
