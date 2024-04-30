@@ -28,4 +28,4 @@ Some helpful software not specific to trees:
 
 ## Hardware
 
-- Consumer grade GPS precision is around ±6 m in urban area, which is not suitable for precision mapping.  There are technologies like [GNSS/RTK](https://habr.com/ru/articles/648247/) and apparently [some devices](https://www.crowdsupply.com/hyfix/rtk-rover) that use that technology, but it has yet to be tested.
+- Consumer grade GPS precision is around ±6 m in urban area, which is not suitable for precision mapping.  There are technologies like [GNSS/RTK](https://habr.com/ru/articles/648247/) and apparently [some devices](https://www.crowdsupply.com/hyfix/rtk-rover) that use that technology, but it is not clear if this is possible to use with a phone.  Please let us know.
