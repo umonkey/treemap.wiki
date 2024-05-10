@@ -3,7 +3,7 @@ This page describes the API endpoints currently implemented.  Some might be miss
 **Table of Contents:**
 
 - Trees
-  - [Add a tree](#add-a-tree)
+  - [Adding trees](#adding-trees)
   - [Get tree details](#get-tree-details)
   - [List trees](#list-trees)
   - [Update tree properties](#update-tree-properties)
@@ -12,8 +12,9 @@ This page describes the API endpoints currently implemented.  Some might be miss
   - [Login with Google](#login-with-google)
 
 
-## Add a tree
+## Adding trees
 
+This endpoint is used to add one or more trees.
 Example request:
 
 ``` HTTP
@@ -21,6 +22,29 @@ POST /v1/trees HTTP/1.0
 Authorization: Bearer ..token..
 
 {
+  "points": [
+    [1.2, 3.4],
+  ],
+  "species": "Fraxinus",
+  "name": "Big Oak",
+  "height": 25.0,
+  "circumference": "3.72",
+  "diameter": "15",
+  "state": "healthy",
+  "notes": null
+}
+```
+
+Returns a list of added tree records with their ids.
+Example response:
+
+``` HTTP
+200 OK HTTP/1.1
+Content-Type: application/json
+
+[
+ {
+  "id": 12345,
   "lat": 1.2,
   "lon": 3.4,
   "name": "Big Oak",
@@ -28,13 +52,9 @@ Authorization: Bearer ..token..
   "circumference": "3.72",
   "diameter": "15",
   "state": "healthy",
-}
-```
-
-Example response:
-
-``` HTTP
-202 OK HTTP/1.1
+  "notes": null
+ }
+]
 ```
 
 
