@@ -1,4 +1,5 @@
 - [[About this app|Home]]
+  - [[Screenshots]]
 - [[API Documentation|API]]
 - [[Installation]]
 - [[Configuration]]
