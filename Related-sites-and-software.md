@@ -1,3 +1,9 @@
+## Demo
+
+- [Yerevan Tree Map](https://treemap.umonkey.net/), an installation of this software.
+- [Yerevan Observer](https://www.youtube.com/@YerevanObserver), an accompanying YouTube channel with street snapshots, used for monitoring and mapping.
+
+
 ## Online maps
 
 - [NYC Tree Map](https://tree-map.nycgovparks.org/)
