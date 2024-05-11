@@ -8,6 +8,10 @@
 - [Treezilla](https://treezilla.org/) (UK)
 - [Leeds Tree Map](https://leaf.leeds.ac.uk/news/i-tree-leeds-putting-a-value-on-the-citys-trees/)
 
+Other useful maps, not necessarily trees:
+
+- [Mapillary](https://www.mapillary.com/app/), an open street view services.
+
 
 ## Software
 
