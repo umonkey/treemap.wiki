@@ -25,3 +25,10 @@ This page shows all available information for a tree.  The page contains the las
 The most typical action for this page is uploading new photos, so the main button is the one to add a new photo.
 
 ![details](https://github.com/umonkey/treemap/assets/16797/f5867fac-ca43-4f33-8873-ad5b3e767235)
+
+
+## Edit tree page
+
+This page contains a form to edit all numeric and textual parameters of a tree: species name, notes, height, crown diameter, circumference.  The circumference can be entered in both meters and centimeters (integer values higher than 3 are considered centimeters), which makes it quicker to enter on phones.
+
+![edit](https://github.com/umonkey/treemap/assets/16797/82fb255c-fb0d-4784-b39f-3980314773e1)
