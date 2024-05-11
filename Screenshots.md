@@ -22,4 +22,6 @@ After a tree marker is clicked, a preview pane is shown with basic details for t
 
 This page shows all available information for a tree.  The page contains the last uploaded photo, a smaller map (not full screen this time), a photo gallery, a comment section and a toolbar with available actions.  The map contains a marker highlighting the current tree, and markers with all other trees, so the user can quickly switch between them.
 
+The most typical action for this page is uploading new photos, so the main button is the one to add a new photo.
+
 ![details](https://github.com/umonkey/treemap/assets/16797/f5867fac-ca43-4f33-8873-ad5b3e767235)
