@@ -12,4 +12,4 @@ The **osm_trees table** is used to store data received from OSM using the [Overp
 | species | string? | Species, if known. |
 | height | float? | Height in meters, if known. |
 | circumference | float? | Trunk circumference at chest level, if known. |
-| diameter_crown | float ? | Crown diameter in meters, if known. |
+| diameter_crown | float? | Crown diameter in meters, if known. |
