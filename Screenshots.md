@@ -34,6 +34,10 @@ The most typical action for this page is uploading new photos, so the main butto
 
 ![details](https://github.com/umonkey/treemap/assets/16797/f5867fac-ca43-4f33-8873-ad5b3e767235)
 
+For galleries, [lightGallery](https://www.lightgalleryjs.com/) is used, which lets the mobile user swipe the photos.
+
+![gallery](https://github.com/umonkey/treemap/assets/16797/7b33a20e-b902-424a-8b72-c4b0c61b05cc)
+
 
 ## Edit tree page
 
