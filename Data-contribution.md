@@ -7,4 +7,4 @@ Tree Map does not collect any information about the user, except their email add
 
 ## Related policies
 
-- [OpenStreetMap](https://www.openstreetmap.org/copyright)
+- [OpenStreetMap Copyright and License](https://www.openstreetmap.org/copyright)
