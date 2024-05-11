@@ -3,3 +3,8 @@ This application, hosted at [treemap.umonkey.net](https://treemap.umonkey.net/),
 ## Privacy policy
 
 Tree Map does not collect any information about the user, except their email address, provided by Google during the authentication step.
+
+
+## Related policies
+
+- [OpenStreetMap](https://www.openstreetmap.org/copyright)
