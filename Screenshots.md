@@ -9,3 +9,17 @@ We use clustering to avoid showing too many markers.
 On mobile devices, we don't show the zoom buttons (+/-), as the user knows that all mobile apps use the pinch gesture to change zoom.
 
 ![home](https://github.com/umonkey/treemap/assets/16797/1a49d107-3ad0-4317-91b3-d60c0eb5950e)
+
+
+## Tree preview
+
+After a tree marker is clicked, a preview pane is shown with basic details for that tree.  On desktop, it is shown as a right sidebar, and contains some buttons with available tree actions.  On phones, the bar is shown in the bottom half of the screen, with the toolbar buttons using the common mobile UI style, with the most used button being a little bigger.
+
+![tree-preview](https://github.com/umonkey/treemap/assets/16797/0f4c4a74-18d2-409c-a934-bdc8ac49c994)
+
+
+## Details page
+
+This page shows all available information for a tree.  The page contains the last uploaded photo, a smaller map (not full screen this time), a photo gallery, a comment section and a toolbar with available actions.  The map contains a marker highlighting the current tree, and markers with all other trees, so the user can quickly switch between them.
+
+![details](https://github.com/umonkey/treemap/assets/16797/f5867fac-ca43-4f33-8873-ad5b3e767235)
