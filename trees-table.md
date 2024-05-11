@@ -1,6 +1,6 @@
 The **trees table** contains information on all trees, either added directly, or coming from OSM.
 
-See 
+See [this file](https://github.com/umonkey/treemap/blob/master/backend/dev/schema-sqlite.sql) for the up to date definition.
 
 ## Table structure
 
