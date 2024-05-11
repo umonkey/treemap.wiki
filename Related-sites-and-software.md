@@ -10,7 +10,7 @@
 
 Other useful maps, not necessarily trees:
 
-- [Mapillary](https://www.mapillary.com/app/), an open street view services.  The [recommended 360° device](https://help.mapillary.com/hc/en-us/articles/115001465989-About-360-cameras) is GoPro Max.
+- [Mapillary](https://www.mapillary.com/app/), an open street view services.  The [recommended](https://help.mapillary.com/hc/en-us/articles/115001465989-About-360-cameras) 360° device is GoPro Max.
 
 
 ## Software
