@@ -1,5 +1,13 @@
 This page contains screenshots from May 11, 2024.
 
+**Table of Contents:**
+
+- [Home page](#home-page)
+- [Tree preview](#tree-preview)
+- [Details page](#details-page)
+- [Edit tree page](#edit-tree-page)
+
+
 ## Home page
 
 The home page is very simple, shows the map full screen and lets the user explore the are by clicking trees and using the search bar in the header.  The map center and initial zoom are configured in the app and are same for all users.  However, the map state is saved in the browser, so next time the user opens the app, they see the map as they left it.
