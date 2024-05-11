@@ -24,6 +24,8 @@ Other serverless databases include [MongoDB Atlas](https://www.mongodb.com/prici
 
 When processing data updates, we use [[event sourcing]] to keep a history of updates.
 
+See also [[database details]].
+
 
 ### Load handling
 
