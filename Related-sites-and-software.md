@@ -13,6 +13,8 @@
 - [All Trees in the Netherlands](https://boomregister.nl/overzichtskaart-van-de-bomen-in-nederland/)
 - [Treezilla](https://treezilla.org/) (UK)
 - [Leeds Tree Map](https://leaf.leeds.ac.uk/news/i-tree-leeds-putting-a-value-on-the-citys-trees/)
+- [FIS-Broker](https://fbinter.stadt-berlin.de/fb/index.jsp?loginkey=alphaDataStart&alphaDataId=s_baumbestand@senstadt), a German database.
+- [Giess den Kiez](https://www.giessdenkiez.de/map?lat=52.510704115669256&lng=13.352486276267399&zoom=18.519376898265655&isPumpsVisible=false&areOnlyMyAdoptedTreesVisible=false&treeAgeMin=0&treeAgeMax=200&treeId=_210022ddfb), another German database.
 
 Other useful maps, not necessarily trees:
 
