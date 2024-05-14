@@ -1,0 +1,1 @@
+Tree photos take a lot of space.  A single photo can take around 4-5 Mb.  A site with many trees can require a lot of disk space, which might not be available or might not be cheap at the hosting server.  It is more convenient to use an S3 compatible file storage.
