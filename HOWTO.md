@@ -1,1 +1,2 @@
 - [[Mapping best practices]]
+- [[HOWTO Store files in S3]]
