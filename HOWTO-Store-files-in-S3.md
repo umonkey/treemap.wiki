@@ -8,4 +8,6 @@ To enable the S3 file storage, the following environment variables need to be de
 AWS_ACCESS_KEY_ID=secret
 AWS_SECRET_ACCESS_KEY=secret
 S3_BUCKET=treemap1-bucket
+S3_REGION=fra1
+S3_ENDPOINT=https://fra1.digitaloceanspaces.com
 ```
