@@ -11,3 +11,9 @@ S3_BUCKET=treemap1-bucket
 S3_REGION=fra1
 S3_ENDPOINT=https://fra1.digitaloceanspaces.com
 ```
+
+If the site was previously running with the local storage, those files can be moved to S3 (after the remote storage is successfully configured) using the following command:
+
+```
+treemap upload-files
+```
