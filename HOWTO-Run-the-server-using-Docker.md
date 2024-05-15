@@ -26,3 +26,25 @@ docker run --detach -p 8002:8000 --volume $PWD/var:/app/var --restart unless-sto
 This will make the app available at [localhost:8002](http://localhost:8002), with the SQLite database stored in `./var`.  The application can be configured using environment variables, see the [[configuration]] page for details.
 
 Note that the app is not yet ready for production, as it lacks user authentication and a lot more.
+
+
+## Configuration
+
+The server is [[configured|Configuration]] using environment variables.  With Docker, those variables can be passed using the `-e` command line switch, for example:
+
+```
+docker run --detach -p 8002:8000 -e AWS_ACCESS_KEY_ID=secret ...
+```
+
+However, with multiple config options, the command line becomes very long, hard to maintain and reproduce.  It is more convenient to put all variables in a text file and use the `--env-file` switch.  The file looks like this:
+
+```
+AWS_ACCESS_KEY_ID=foo
+AWS_SECRET_ACCESS_KEY=bar
+```
+
+The command line looks like this:
+
+```
+docker run --detach -p 8002:8000 --env-file env.txt ...
+```
