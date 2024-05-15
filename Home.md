@@ -47,7 +47,7 @@ User experience:
 
 Backend:
 
-- The application is distributed as a Docker container ready to run on any system.
+- The application is distributed as a Docker container [[ready to run|HOWTO Run the server using Docker]] on any system.
 - No compilation is needed, and no additional components need to be installed, other than the Docker infrastructure (or Podman).
 
 Frontend:
