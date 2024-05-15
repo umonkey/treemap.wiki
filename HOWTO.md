@@ -1,2 +1,3 @@
 - [[Mapping best practices]]
 - [[HOWTO Store files in S3]]
+- [[HOWTO Run the server using Docker]]
