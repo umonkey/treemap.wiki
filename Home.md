@@ -36,7 +36,7 @@ Currently, there is a built in simple queue based on SQLite.  The plans are to a
 
 ### File storage
 
-It should be possible to use an external file storage, probably based on S3.  While the database can easily live on a small disk, even for a huge map, storing multiple photos for 1M of trees is going to require a lot of space.  So an infinite storage is a requirement for any public service.
+It should be possible to [[use an external file storage|HOWTO Store file in S3]], probably based on S3.  While the database can easily live on a small disk, even for a huge map, storing multiple photos for 1M of trees is going to require a lot of space.  So an infinite storage is a requirement for any public service.
 
 
 ## Requirements
