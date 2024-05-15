@@ -1,4 +1,4 @@
-Tree photos take a lot of space.  A single photo can take around 4-5 Mb.  A site with many trees can require a lot of disk space, which might not be available or might not be cheap at the hosting server.  It is more convenient to use an S3 compatible file storage.
+Tree photos take a lot of space.  A single photo can take around 4-5 Mb.  A site with many trees can require a lot of disk space, which might not be available or might not be cheap at the hosting server.  It is more convenient to use an S3 compatible file storage.  Using an [S3 compatible storage][1] as file storage allows one to run a large and busy tree map on small hardware.
 
 When an S3 compatible storage is used, files are stored in that storage, and read from there, bypassing the local file system altogether.
 
@@ -17,3 +17,5 @@ If the site was previously running with the local storage, those files can be mo
 ```
 treemap upload-files
 ```
+
+[1]: https://en.wikipedia.org/wiki/Amazon_S3
