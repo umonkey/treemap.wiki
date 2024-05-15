@@ -69,6 +69,6 @@ This is a simple task tracker.
 - [x] Set up Docker image publishing via GitHub Actions.
 - [ ] Rate limit updates.
 - [ ] Rate limit file uploads.
-- [ ] Optionally use S3 as file storage.
+- [x] Optionally [[use S3 as file storage|HOWTO Store files in S3]].
 - [x] Add local zero-config file upload backend for testing.
 - [ ] Add some load testing scripts.
