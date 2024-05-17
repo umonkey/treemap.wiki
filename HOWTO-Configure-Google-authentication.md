@@ -1,0 +1,1 @@
+Google was chosen as the primary authentication method because the main target audience of this app is people with mobile phones mapping on the go, and apparently all mobile phones have a Google account.
