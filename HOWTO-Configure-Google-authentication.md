@@ -3,4 +3,4 @@ Google was chosen as the primary authentication method because the main target a
 For the authentication to work, a client id is needed.  It can be requested in the Google APIs console, following [this guide](https://developers.google.com/identity/sign-in/web/sign-in).  The client id then needs to be put in [src/utils/config.ts](https://github.com/umonkey/treemap/blob/master/frontend/src/utils/config.ts) for the frontend, then the app needs to be compiled.  No other actions needed to be taken.  A few notes:
 
 - Note that the client id is not secret, anyone can see it, that's OK.  But you should configure it in the Google APIs to restrict access from sites other than your own.  Otherwise anyone can use your client id, exhaust your quota, and you'd have to pay to continue letting the users log in.
-- The authentication app is in testing mode by default, limited to 100 active users.  You need to *publish* it before it can be used by a broader audience.
+- The authentication app is in testing mode by default, limited to 100 active users.  If you expect more than 100 users, you should *publish* the app, file it for verification by Google.
