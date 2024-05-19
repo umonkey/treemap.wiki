@@ -2,3 +2,4 @@
 - [[HOWTO Store files in S3]]
 - [[HOWTO Run the server using Docker]]
 - [[HOWTO Configure Google authentication]]
+- [[HOWTO Backup the SQLite database]]
