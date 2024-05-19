@@ -28,3 +28,5 @@ ls -lh $TARGET_FOLDER
 echo "Copying to Dropbox..."
 rclone copy $TARGET_FOLDER "$REMOTE"
 ```
+
+Results of this script for the Yerevan Tree Map project can be found on [this page](https://www.dropbox.com/scl/fo/e28bfrhn73wkfj535lrrj/AFhMhMhG-fq4b5k6RYcW6KU?rlkey=nsbclmnxfpmo58pknma2v9oe0&st=n6dvoda4&dl=0).
