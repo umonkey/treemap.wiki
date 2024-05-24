@@ -8,3 +8,11 @@ Just fly with your drone over the area that you would like to capture, point the
 ## Stitch the images
 
 [OpenDroneMap](https://www.opendronemap.org/) is a software that takes a bunch of drone photos and stitches them together to create a single image with combined data.  The easiest way to use it is from the command line, using Docker, as described on [this page](https://www.opendronemap.org/odm/).
+
+TLDR: create a folder named `datasets/project/images`, put your images in that folder, then run the following command:
+
+```
+docker run -ti --rm -v $PWD/datasets:/datasets docker.io/opendronemap/odm --project-path /datasets project
+```
+
+It will take a short while, then your resulting image will be available in `datasets/project/odm_orthophoto/odm_orthophoto.tif`.
