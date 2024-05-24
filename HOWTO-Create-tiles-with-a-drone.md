@@ -12,6 +12,8 @@ It is possible and rather easy to create detailed base map layer with consumer g
 
 Just fly with your drone over the area that you would like to capture, point the camera down, and take photos.  Best to keep altitude fixed, like 100 or 150 meters above ground.
 
+This tutorial was tested with DJI Mini 2, works fine.
+
 
 ## Stitch the images
 
