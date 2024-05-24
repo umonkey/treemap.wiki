@@ -18,6 +18,17 @@ docker run -ti --rm -v $PWD/datasets:/datasets docker.io/opendronemap/odm --proj
 It will take a short while, then your resulting image will be available in `datasets/project/odm_orthophoto/odm_orthophoto.tif`.
 
 
+## Create tiles
+
+Tiles are small square image files which are actually used by Leaflet and other map frameworks.  This is usually done using the [GDAL software](https://gdal.org/index.html), which is again easiest to do with Docker, by running the following command:
+
+```
+docker run --rm -v $PWD:/home ghcr.io/osgeo/gdal:alpine-normal-latest gdal2tiles --zoom=2-25 /home/datasets/project/odm_orthophoto/odm_orthophoto.tif /home/tiles
+```
+
+This will take some times, then your tile images will be ready in the `tiles` folder.
+
+
 ## See also
 
 - [ODM Tutorial](https://docs.opendronemap.org/tutorials/)
