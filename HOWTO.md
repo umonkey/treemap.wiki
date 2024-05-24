@@ -3,3 +3,4 @@
 - [[HOWTO Run the server using Docker]]
 - [[HOWTO Configure Google authentication]]
 - [[HOWTO Backup the SQLite database]]
+- [[HOWTO Create tiles with a drone]]
