@@ -33,6 +33,11 @@ Some helpful software not specific to trees:
 - [StreetComplete](https://streetcomplete.app/), update OSM maps on the go.
 
 
+## Other mapping tools
+
+- [Mapilio](https://mapilio.com/app), open street view like service.
+
+
 ## Publications
 
 - [Where are all the trees?](https://open-innovations.org/blog/2023-05-23-where-are-all-the-trees)
