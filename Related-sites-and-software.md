@@ -16,10 +16,6 @@
 - [FIS-Broker](https://fbinter.stadt-berlin.de/fb/index.jsp?loginkey=alphaDataStart&alphaDataId=s_baumbestand@senstadt), a German database.
 - [Giess den Kiez](https://www.giessdenkiez.de/map?lat=52.510704115669256&lng=13.352486276267399&zoom=18.519376898265655&isPumpsVisible=false&areOnlyMyAdoptedTreesVisible=false&treeAgeMin=0&treeAgeMax=200&treeId=_210022ddfb), another German database.
 
-Other useful maps, not necessarily trees:
-
-- [Mapillary](https://www.mapillary.com/app/), an open street view services.  The [recommended](https://help.mapillary.com/hc/en-us/articles/115001465989-About-360-cameras) 360° device is GoPro Max.
-
 
 ## Software
 
@@ -36,6 +32,7 @@ Some helpful software not specific to trees:
 ## Other mapping tools
 
 - [Mapilio](https://mapilio.com/app), open street view like service.
+- [Mapillary](https://www.mapillary.com/app/), an open street view services.  The [recommended](https://help.mapillary.com/hc/en-us/articles/115001465989-About-360-cameras) 360° device is GoPro Max.
 
 
 ## Publications
