@@ -1,6 +1,6 @@
 - [[About this app|Home]]
   - [[Screenshots]]
-  - [[TODO]]
+  - [[Feature map]]
 - [[API Documentation|API]]
 - [[Installation]]
 - [[Configuration]]
