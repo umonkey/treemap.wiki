@@ -1,5 +1,3 @@
-This is a simple task tracker.
-
 **Table of Contents:**
 
 - [Features](#features)
