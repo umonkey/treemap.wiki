@@ -19,7 +19,7 @@ echo ".clone $TARGET_FILE" | sqlite3 $SOURCE >/dev/null
 echo "Cleaning up the database..."
 echo "DROP TABLE IF EXISTS upload_tickets;" | sqlite3 $TARGET_FILE
 echo "DROP TABLE IF EXISTS queue_messages;" | sqlite3 $TARGET_FILE
-echo "UPDATE users SET email = 'redacted', name = 'redacted', picture = 'redacted';" | sqlite3 $TARGET_FILE
+echo "DROP TABLE IF EXISTS users;" | sqlite3 $TARGET_FILE
 echo "VACUUM;" | sqlite3 $TARGET_FILE
 
 echo "Compressing..."
