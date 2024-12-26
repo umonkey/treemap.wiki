@@ -37,7 +37,7 @@ Some helpful software not specific to trees:
 
 ## Other map based projects
 
-- [street.art](https://streeet.art/), a map of street art.
+- [streeet.art](https://streeet.art/), a map of street art.
 
 
 ## Publications
