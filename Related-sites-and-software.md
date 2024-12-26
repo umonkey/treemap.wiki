@@ -35,6 +35,11 @@ Some helpful software not specific to trees:
 - [Mapillary](https://www.mapillary.com/app/), an open street view services.  The [recommended](https://help.mapillary.com/hc/en-us/articles/115001465989-About-360-cameras) 360° device is GoPro Max.
 
 
+## Other map based projects
+
+- [street.art](https://streeet.art/), a map of street art.
+
+
 ## Publications
 
 - [Where are all the trees?](https://open-innovations.org/blog/2023-05-23-where-are-all-the-trees)
