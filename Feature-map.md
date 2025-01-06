@@ -42,7 +42,7 @@
   - [x] Change (correct) tree location.
   - [x] Add photos.
   - [x] Add comments.
-    - [ ] Display comment author and userpic.
+    - [x] Display comment author and userpic.
 - [ ] Community features.
   - [x] Authenticate using Google, Android-friendly.
   - [x] Share a tree.
