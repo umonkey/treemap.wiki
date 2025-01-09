@@ -1,4 +1,5 @@
 This page collects findings on how to integrate with OSM.
+We currently publish our data as user [YerevanTreeMaps](https://www.openstreetmap.org/user/YerevanTreeMap).
 
 **Table of Contents:**
 
@@ -13,6 +14,7 @@ This page collects findings on how to integrate with OSM.
 
 - [x] Import new trees from OSM.
 - [ ] Import tree updates from OSM.
+- [x] Send new trees to OSM.
 - [ ] Send changes to OSM.
 
 
