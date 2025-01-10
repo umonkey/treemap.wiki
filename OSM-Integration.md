@@ -38,11 +38,7 @@ In OSM, single trees are nodes with the following tags of our interest:
 
 ## Pulling data from OSM
 
-A script that runs every hour pulls data from OSM using the Overpass API.  All matching nodes are saved in the [[osm_trees table]].  For new records, a matching local tree is found, and its `osm_id` property is updated.  If the node is known, it is ignored.
-
-Room for improvement:
-
-- Pull attribute changes from OSM.
+Updates are pulled from OSM using the `treemap osm-pull` command.  That command uses the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) to pull all `natural=tree` nodes from the configured area and put them with the related tags in the [[osm_trees table]].  Next we see if there are OSM nodes for which we don't have records in our [[trees table]] (matching by the `osm_id` field) and we add them.  That's how we pull new trees from OSM.  This process normally runs every hour.
 
 
 ## Some tools
