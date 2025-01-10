@@ -15,8 +15,8 @@ We currently publish our data as user [YerevanTreeMaps](https://www.openstreetma
 
 - [x] Import new trees from OSM.
 - [ ] Import tree updates from OSM.
-- [x] Send new trees to OSM.
-- [ ] Send changes to OSM.
+- [x] Export new trees to OSM.
+- [ ] Export changes to OSM.
 
 
 ## OSM basics
