@@ -7,6 +7,7 @@ We currently publish our data as user [YerevanTreeMaps](https://www.openstreetma
 - [OSM basics](#osm-basics)
 - [Integration plan](#integration-plan)
 - [Pulling data from OSM](#pulling-data-from-osm)
+- [Pushing data to OSM](#pushing-data-to-osm)
 - [Some tools](#some-tools)
 
 
