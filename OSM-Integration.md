@@ -5,7 +5,6 @@ We currently publish our data as user [YerevanTreeMaps](https://www.openstreetma
 
 - [Current status](#current-status)
 - [OSM basics](#osm-basics)
-- [Integration plan](#integration-plan)
 - [Pulling data from OSM](#pulling-data-from-osm)
 - [Pushing data to OSM](#pushing-data-to-osm)
 - [Some tools](#some-tools)
@@ -28,13 +27,6 @@ In OSM, single trees are nodes with the following tags of our interest:
 - [genus](https://wiki.openstreetmap.org/wiki/Key:genus), holds the first part of the latin scientific name, like *Quercus* or *Fraxinus*.  There are also localized versions like [genus:en](https://wiki.openstreetmap.org/wiki/Key:genus:en).
 - [species](https://wiki.openstreetmap.org/wiki/Key:species) is the full latin name, like *Quercus robur* or *Tilia cordata*.  If this is set, then `genus` is not needed.
 - [species:wikidata](https://wiki.openstreetmap.org/wiki/Key:species:wikidata) which is a code like *Q158746* which has a detailed information on the [wikidata site](https://www.wikidata.org/wiki/Q158746), including names in many different languages, photos.  Would be great to use this in our species suggestions.
-
-
-## Integration plan
-
-1. Add the [[osm_trees table]] to contain information on all trees found during last import.  The table should contain all data that we use, like: genus, height, circumference, etc.  Use this table to create diffs when sending updates.
-2. Create a script that pulls data from OSM and adds it to the [[osm_trees table]].
-3. Add an `osm_id` field to the [[trees table]] to map local trees to OSM.  Assign a value when creating new nodes in OSM.
 
 
 ## Pulling data from OSM
