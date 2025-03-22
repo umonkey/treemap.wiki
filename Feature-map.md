@@ -59,6 +59,10 @@
   - [ ] Pull tree changes from OSM.
   - [ ] Push changes to OSM.
 
+Other features:
+
+- [[Tree mapper mode]]
+
 
 ## Development
 
