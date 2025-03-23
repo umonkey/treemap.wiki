@@ -62,6 +62,7 @@
 Other features:
 
 - [[Tree mapper mode]], for quicker adding of new trees.
+- [[Tree replacement]], for tracking history of a tree place.
 
 
 ## Development
