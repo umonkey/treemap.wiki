@@ -1,4 +1,4 @@
-**Tree replacement** is a [[feature|Features]] that allows tracking multiple trees historically planted in the same place.  It also simplifies the process of updating trees which were replaced in real life.
+**Tree replacement** is a [[feature|Feature map]] that allows tracking multiple trees historically planted in the same place.  It also simplifies the process of updating trees which were replaced in real life.
 
 Feature status: planned.
 
