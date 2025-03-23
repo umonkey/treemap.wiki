@@ -11,7 +11,7 @@ The following user interface changes are introduced.
 
 ## Screenshots
 
-[![Home page](images/Mapped-mode-home.thumb.jpg)](images/Mapped-mode-home.jpg) [![Location picker](images/Mapped-mode-map.thumb.jpg)](images/Mapped-mode-map.jpg) [![New tree form](images/Mapped-mode-form.thumb.jpg)](images/Mapped-mode-form.jpg)
+[![Home page](images/Mapper-mode-home.thumb.jpg)](images/Mapper-mode-home.jpg) [![Location picker](images/Mapper-mode-map.thumb.jpg)](images/Mapper-mode-map.jpg) [![New tree form](images/Mapper-mode-form.thumb.jpg)](images/Mapper-mode-form.jpg)
 
 
 ## Implementation details
