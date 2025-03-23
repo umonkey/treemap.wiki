@@ -4,6 +4,9 @@ from PIL import Image
 import os
 import glob
 
+MAX_WIDTH = 1000
+MAX_HEIGHT = 300
+
 def is_image(fn):
     if '.thumb.' in fn:
         return False
@@ -36,7 +39,7 @@ def process_image(fn):
 
     try:
         img = Image.open(fn)
-        img.thumbnail((1000, 100))
+        img.thumbnail((MAX_WIDTH, MAX_HEIGHT))
         img.save(dst, format)
     except Exception as e:
         print(f"Error processing image {fn}: {e}")
