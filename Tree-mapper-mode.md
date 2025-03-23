@@ -9,6 +9,11 @@ The following user interface changes are introduced.
 - After the tree is added, the user is brought back to the main map page, instead of the tree details page.  This lets them add another tree quickly, without having to go to the home page every time.
 
 
+## Screenshots
+
+[![Home page](images/Mapped-mode-home.thumb.jpg)](images/Mapped-mode-home.jpg) [![Location picker](images/Mapped-mode-map.thumb.jpg)](images/Mapped-mode-map.jpg) [![New tree form](images/Mapped-mode-form.thumb.jpg)](images/Mapped-mode-form.jpg)
+
+
 ## Implementation details
 
 When the button is clicked, a flag is set in the local storage, which indicates that the mode is on.
