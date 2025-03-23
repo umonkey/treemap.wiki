@@ -61,7 +61,7 @@
 
 Other features:
 
-- [[Tree mapper mode]]
+- [[Tree mapper mode]], for quicker adding of new trees.
 
 
 ## Development
