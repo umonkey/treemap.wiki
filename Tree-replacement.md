@@ -1,0 +1,18 @@
+**Tree replacement** is a feature that allows tracking multiple trees historically planted in the same place.
+
+## User Experience
+
+- When the user is in the [[Tree Mapper mode]], and they click the (...) button on the tree page, the menu contains an option named "Replace tree".
+- When that option is clicked, a form opens to add a new tree, with the following defaults:
+  - coordinates are of the tree being replaced,
+  - the planting year is set to current,
+  - state is set to healthy.
+- When the form is submitted, the old tree status is automatically set to "gone".
+- On the tree page, there is a link to the tree which previously existed on this location.
+
+
+## Implementation details
+
+- The "trees" table has an additional numeric field "replaces", which contains the id of the previous tree.
+- When the form is submitted, there's an optional "replaces" field with the previous tree id.
+- When the tree is saved, the old tree status is set to "gone".
