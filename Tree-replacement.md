@@ -1,5 +1,8 @@
 **Tree replacement** is a feature that allows tracking multiple trees historically planted in the same place.
 
+Feature status: planned.
+
+
 ## User Experience
 
 - When the user is in the [[Tree Mapper mode]], and they click the (...) button on the tree page, the menu contains an option named "Replace tree".
