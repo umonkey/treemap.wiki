@@ -1,5 +1,8 @@
 **Tree mapper mode** is a special application mode which helps adding new trees quickly and efficiently.
 
+> Feature status: fully implemented.
+
+
 ## User Experience
 
 The following user interface changes are introduced.
