@@ -16,6 +16,6 @@ Feature status: planned.
 
 ## Implementation details
 
-- The "trees" table has an additional numeric field "replaces", which contains the id of the previous tree.
+- The "trees" table has an additional numeric fields "replaces" and "replaced_by", which contain ids of the previous/successor trees.
 - When the form is submitted, there's an optional "replaces" field with the previous tree id.
 - When the tree is saved, the old tree status is set to "gone".
