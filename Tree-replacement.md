@@ -19,3 +19,9 @@ Feature status: planned.
 - The "trees" table has an additional numeric fields "replaces" and "replaced_by", which contain ids of the previous/successor trees.
 - When the form is submitted, there's an optional "replaces" field with the previous tree id.
 - When the tree is saved, the old tree status is set to "gone".
+
+
+## Progress
+
+This feature was implemented on April 26, 2025.
+See [this commit](https://github.com/umonkey/treemap/commit/ce8372e5cae1b2bef009baeecb7645699b3059e1).
