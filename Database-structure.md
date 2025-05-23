@@ -11,3 +11,11 @@ The following tables are being used:
 - [[trees_props table]] is where changes to individual properties are logged.
 - [[upload_tickets table]] stores temporary information on upload requests.
 - [[users table]] stores information on all user accounts.
+
+## Tables
+
+### uploads
+
+This table contains records of source files received from the user.
+Each file has a unique id, which is also the name of the file in the local file system.
+These files aren't used anywhere directly, but they are used for creating tree photos by submitting an upload id.
