@@ -8,7 +8,7 @@
 
 - [NYC Tree Map](https://tree-map.nycgovparks.org/)
 - [Edinburgh Tree Map](http://edinburghtreemap.org/)
-- [London Street Trees](https://apps.london.gov.uk/street-trees/).  Has around 1.1M trees from total 8M trees of London.  Uses vector tiles, with tree data apparently embedded into tiles, which makes it blazingly fast.  No photos, but they embed Google Street View instead.  The data comes from various local authorities.
+- [London Street Trees](https://apps.london.gov.uk/street-trees/).  Has around 1.1M trees from total 8M trees of London.  Uses vector tiles, with tree data apparently embedded into tiles, which makes it blazingly fast.  No photos, but they embed Google Street View instead.  The data comes from various local authorities, aggregated by [Ordnance Survey](https://www.ordnancesurvey.co.uk/).
 - [Melbourne Tree Map](http://melbourneurbanforestvisual.com.au/#mapexplore)
 - [All Trees in the Netherlands](https://boomregister.nl/overzichtskaart-van-de-bomen-in-nederland/)
 - [Treezilla](https://treezilla.org/) (UK)
