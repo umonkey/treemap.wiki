@@ -1,0 +1,2 @@
+**Heat maps** display the relative activity for a particular date in a way that's easy to understand.
+The data is grouped in weeks and the "heat" level is calculated by the number of trees added or updated during that day.
