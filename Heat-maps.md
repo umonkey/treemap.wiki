@@ -1,2 +1,5 @@
-**Heat maps** display the relative activity for a particular date in a way that's easy to understand.
-The data is grouped in weeks and the "heat" level is calculated by the number of trees added or updated during that day.
+**Heat maps** let users understand how the activity was spread over time.
+It is displayed as a grid, where each cell is a single day.
+The color (heat) of that cell indicates how many trees were updated during that day.
+
+When calculating the heat, we count the number of trees that were added or updated during that day.
