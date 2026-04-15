@@ -7,7 +7,6 @@
 - [[HOWTO]]
 - [[Development]]
   - [[User Stories]]
-  - [[OSM Integration]]
   - [[Database structure]]
 - [[Data contribution]]
 - [[Related|Related sites and software]]
